@@ -14,7 +14,7 @@
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.90909
+      Weight: 0.84848
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nocturne",custom_name={text:"Nocturne, Blade of the Moonless Night",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Forged when the moon forgot to rise",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Nocturne, Blade of the Moonless Night","color":"dark_purple","bold":true},{"text":" from the Nitro Booster Crate! (1%)","color":"gray"}]'
@@ -28,7 +28,7 @@
           Id: "nitro_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -43,7 +43,7 @@
           Id: "nitro_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -58,7 +58,7 @@
           Id: "nitro_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -73,45 +73,30 @@
           Id: "nitro_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
       Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:nitro_boots",equippable={slot:"feet",asset_id:"framed:nitro"},custom_name={text:"Nitro Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
-      DisplayName: "<bold><light_purple>Nitro Aegis"
-      DisplayItem: "shield"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "shield_nitro"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.6% chance"
-      DisplayEnchantments:
-        - "unbreaking:4"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:shield[item_model="framed:shield_nitro",custom_name={text:"Nitro Aegis",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={unbreaking:4,mending:1}] 1'
-    "6":
       DisplayName: "<white>Diamond Sword"
       DisplayItem: "diamond_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "sharpness:4"
         - "unbreaking:3"
       Weight: 8
       Commands:
         - 'give %player% minecraft:diamond_sword[enchantments={sharpness:4,unbreaking:3}] 1'
-    "7":
+    "6":
       DisplayName: "<white>Diamond Pickaxe"
       DisplayItem: "diamond_pickaxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "efficiency:4"
         - "fortune:2"
@@ -119,39 +104,39 @@
       Weight: 8
       Commands:
         - 'give %player% minecraft:diamond_pickaxe[enchantments={efficiency:4,fortune:2,unbreaking:3}] 1'
-    "8":
+    "7":
       DisplayName: "<white>8x Diamond"
       DisplayItem: "diamond"
       DisplayAmount: 8
       DisplayLore:
-        - "<white>Common <reset><gray>- 13.2% chance"
+        - "<white>Common <reset><gray>- 14.1% chance"
       Weight: 12
       Commands:
         - 'give %player% minecraft:diamond 8'
-    "9":
+    "8":
       DisplayName: "<white>8x Golden Apple"
       DisplayItem: "golden_apple"
       DisplayAmount: 8
       DisplayLore:
-        - "<white>Common <reset><gray>- 11% chance"
+        - "<white>Common <reset><gray>- 11.8% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:golden_apple 8'
-    "10":
+    "9":
       DisplayName: "<white>32x Experience Bottle"
       DisplayItem: "experience_bottle"
       DisplayAmount: 32
       DisplayLore:
-        - "<white>Common <reset><gray>- 11% chance"
+        - "<white>Common <reset><gray>- 11.8% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:experience_bottle 32'
-    "11":
+    "10":
       DisplayName: "<white>Enchanted Golden Apple"
       DisplayItem: "enchanted_golden_apple"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.4% chance"
+        - "<green>Uncommon <reset><gray>- 4.7% chance"
       Weight: 4
       Commands:
         - 'give %player% minecraft:enchanted_golden_apple 1'

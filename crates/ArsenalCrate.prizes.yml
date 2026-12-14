@@ -14,7 +14,7 @@
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.90909
+      Weight: 0.84848
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_pheonix_grace",custom_name={text:"Phoenix Grace, Ember of Rebirth",color:"gold",bold:true,italic:false},custom_data={fwa:"fire"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"It burned, it fell, it rose again",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Phoenix Grace, Ember of Rebirth","color":"gold","bold":true},{"text":" from the Arsenal Crate! (1%)","color":"gray"}]'
@@ -28,7 +28,7 @@
           Id: "arsenal_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -43,7 +43,7 @@
           Id: "arsenal_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -58,7 +58,7 @@
           Id: "arsenal_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -73,33 +73,18 @@
           Id: "arsenal_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
       Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:arsenal_boots",equippable={slot:"feet",asset_id:"framed:arsenal"},custom_name={text:"Forgeborn Boots",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
-      DisplayName: "<bold><gold>Forgeborn Bulwark"
-      DisplayItem: "shield"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "shield_arsenal"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.6% chance"
-      DisplayEnchantments:
-        - "unbreaking:4"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:shield[item_model="framed:shield_arsenal",custom_name={text:"Forgeborn Bulwark",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={unbreaking:4,mending:1}] 1'
-    "6":
       DisplayName: "<white>Diamond Sword"
       DisplayItem: "diamond_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11% chance"
+        - "<white>Common <reset><gray>- 11.8% chance"
       DisplayEnchantments:
         - "sharpness:5"
         - "unbreaking:3"
@@ -107,24 +92,24 @@
       Weight: 10
       Commands:
         - 'give %player% minecraft:diamond_sword[enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
-    "7":
+    "6":
       DisplayName: "<white>Diamond Axe"
       DisplayItem: "diamond_axe"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "sharpness:5"
         - "unbreaking:3"
       Weight: 8
       Commands:
         - 'give %player% minecraft:diamond_axe[enchantments={sharpness:5,unbreaking:3}] 1'
-    "8":
+    "7":
       DisplayName: "<white>Bow"
       DisplayItem: "bow"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<white>Common <reset><gray>- 9.4% chance"
       DisplayEnchantments:
         - "power:5"
         - "unbreaking:3"
@@ -132,12 +117,12 @@
       Weight: 8
       Commands:
         - 'give %player% minecraft:bow[enchantments={power:5,unbreaking:3,infinity:1}] 1'
-    "9":
+    "8":
       DisplayName: "<white>Crossbow"
       DisplayItem: "crossbow"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.6% chance"
+        - "<green>Uncommon <reset><gray>- 7.1% chance"
       DisplayEnchantments:
         - "quick_charge:3"
         - "multishot:1"
@@ -145,30 +130,30 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:crossbow[enchantments={quick_charge:3,multishot:1,unbreaking:3}] 1'
-    "10":
+    "9":
       DisplayName: "<white>Netherite Ingot"
       DisplayItem: "netherite_ingot"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.6% chance"
+        - "<green>Uncommon <reset><gray>- 7.1% chance"
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_ingot 1'
-    "11":
+    "10":
       DisplayName: "<white>32x Arrow"
       DisplayItem: "arrow"
       DisplayAmount: 32
       DisplayLore:
-        - "<white>Common <reset><gray>- 11% chance"
+        - "<white>Common <reset><gray>- 11.8% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:arrow 32'
-    "12":
+    "11":
       DisplayName: "<white>Enchanted Golden Apple"
       DisplayItem: "enchanted_golden_apple"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.4% chance"
+        - "<green>Uncommon <reset><gray>- 4.7% chance"
       Weight: 4
       Commands:
         - 'give %player% minecraft:enchanted_golden_apple 1'
