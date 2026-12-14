@@ -98,7 +98,7 @@ Crate:
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.9798
+      Weight: 1.0101
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_true_excalibur",custom_name={text:"Excalibur, Oath of the First King",color:"gold",bold:true,italic:false},custom_data={fwa:"holy"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Drawn only by the worthy",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Excalibur, Oath of the First King","color":"gold","bold":true},{"text":" from the Crusader Crate! (1%)","color":"gray"}]'
@@ -112,12 +112,13 @@ Crate:
           Id: "templar_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 14.3% chance"
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
       DisplayEnchantments:
         - "protection:4"
-      Weight: 14
+      Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:templar_helmet",equippable={slot:"head"},custom_name={text:"Templar Helmet",color:"white",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:templar_helmet",equippable={slot:"head"},custom_name={text:"Templar Helmet",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Templar Helmet","color":"white","bold":true},{"text":" from the Crusader Crate! (15.8%)","color":"gray"}]'
     "2":
       DisplayName: "<bold><white>Templar Chestplate"
       DisplayItem: "netherite_chestplate"
@@ -127,12 +128,13 @@ Crate:
           Id: "templar_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 14.3% chance"
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
       DisplayEnchantments:
         - "protection:4"
-      Weight: 14
+      Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:templar_chestplate",equippable={slot:"chest",asset_id:"framed:templar"},custom_name={text:"Templar Chestplate",color:"white",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:templar_chestplate",equippable={slot:"chest",asset_id:"framed:templar"},custom_name={text:"Templar Chestplate",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Templar Chestplate","color":"white","bold":true},{"text":" from the Crusader Crate! (15.8%)","color":"gray"}]'
     "3":
       DisplayName: "<bold><white>Templar Leggings"
       DisplayItem: "netherite_leggings"
@@ -142,12 +144,13 @@ Crate:
           Id: "templar_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 14.3% chance"
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
       DisplayEnchantments:
         - "protection:4"
-      Weight: 14
+      Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:templar_leggings",equippable={slot:"legs",asset_id:"framed:templar"},custom_name={text:"Templar Leggings",color:"white",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:templar_leggings",equippable={slot:"legs",asset_id:"framed:templar"},custom_name={text:"Templar Leggings",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Templar Leggings","color":"white","bold":true},{"text":" from the Crusader Crate! (15.8%)","color":"gray"}]'
     "4":
       DisplayName: "<bold><white>Templar Boots"
       DisplayItem: "netherite_boots"
@@ -157,12 +160,13 @@ Crate:
           Id: "templar_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 14.3% chance"
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
       DisplayEnchantments:
         - "protection:4"
-      Weight: 14
+      Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:templar_boots",equippable={slot:"feet",asset_id:"framed:templar"},custom_name={text:"Templar Boots",color:"white",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+        - 'give %player% minecraft:netherite_boots[item_model="framed:templar_boots",equippable={slot:"feet",asset_id:"framed:templar"},custom_name={text:"Templar Boots",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Templar Boots","color":"white","bold":true},{"text":" from the Crusader Crate! (15.8%)","color":"gray"}]'
     "5":
       DisplayName: "<bold><white>Crusader's Oathblade"
       DisplayItem: "netherite_sword"
@@ -172,47 +176,46 @@ Crate:
           Id: "crusader_greatsword"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 10.2% chance"
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
         - "<dark_gray><italic>Sworn to the last crusade"
         - "<gray>Ability: <white>Radiant Smite"
       DisplayEnchantments:
-        - "sharpness:6"
-      Weight: 10
+        - "sharpness:7"
+      Weight: 12
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,smite:5,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy"},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Crusader''s Oathblade","color":"white","bold":true},{"text":" from the Crusader Crate! (11.9%)","color":"gray"}]'
     "6":
-      DisplayName: "<white>8x Golden Apple"
-      DisplayItem: "golden_apple"
-      DisplayAmount: 8
-      DisplayLore:
-        - "<white>Common <reset><gray>- 10.2% chance"
-      Weight: 10
-      Commands:
-        - 'give %player% minecraft:golden_apple 8'
-    "7":
-      DisplayName: "<white>8x Gold Block"
-      DisplayItem: "gold_block"
-      DisplayAmount: 8
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8.2% chance"
-      Weight: 8
-      Commands:
-        - 'give %player% minecraft:gold_block 8'
-    "8":
-      DisplayName: "<white>32x Experience Bottle"
-      DisplayItem: "experience_bottle"
-      DisplayAmount: 32
-      DisplayLore:
-        - "<white>Common <reset><gray>- 10.2% chance"
-      Weight: 10
-      Commands:
-        - 'give %player% minecraft:experience_bottle 32'
-    "9":
-      DisplayName: "<white>Enchanted Golden Apple"
-      DisplayItem: "enchanted_golden_apple"
+      DisplayName: "<bold><white>Crusader's Excavator"
+      DisplayItem: "netherite_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "crusader_pickaxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.1% chance"
-      Weight: 3
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
+        - "<dark_gray><italic>Even stone bows to the oath"
+      DisplayEnchantments:
+        - "efficiency:5"
+      Weight: 12
       Commands:
-        - 'give %player% minecraft:enchanted_golden_apple 1'
+        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:crusader_pickaxe",custom_name={text:"Crusader''s Excavator",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"Even stone bows to the oath",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":3,"excellentenchants:smelter":1,"excellentenchants:telekinesis":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Crusader''s Excavator","color":"white","bold":true},{"text":" from the Crusader Crate! (11.9%)","color":"gray"}]'
+    "7":
+      DisplayName: "<bold><white>Oathbow of the Crusade"
+      DisplayItem: "bow"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "crusader_bow"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
+        - "<dark_gray><italic>Every arrow a vow kept"
+      DisplayEnchantments:
+        - "power:5"
+      Weight: 12
+      Commands:
+        - 'give %player% minecraft:bow[item_model="framed:crusader_bow",custom_name={text:"Oathbow of the Crusade",color:"white",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"Every arrow a vow kept",color:"dark_gray",italic:true}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:electrified_arrows":2,"excellentenchants:sniper":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Oathbow of the Crusade","color":"white","bold":true},{"text":" from the Crusader Crate! (11.9%)","color":"gray"}]'
