@@ -1,0 +1,18 @@
+isEnabled: true
+entityType: ZOMBIE
+name: "$bossLevel &6&lThe Labyrinth Minotaur"
+level: dynamic
+healthMultiplier: 6.0
+damageMultiplier: 1.8
+customModel: minotaur
+followDistance: 40
+isPersistent: false
+scale: 1.0
+announcementPriority: 3
+spawnMessage: "&6The ground shakes... &lThe Labyrinth Minotaur&6 has been awakened!"
+deathMessages:
+- "&6&lThe Labyrinth Minotaur &6has fallen!"
+- "&7Slain by: &e$players"
+powers:
+- attack_push.yml
+- ground_pound.yml

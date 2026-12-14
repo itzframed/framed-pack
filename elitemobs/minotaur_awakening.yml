@@ -1,0 +1,18 @@
+isEnabled: true
+eventType: BREAK_BLOCK
+bossFilenames:
+- minotaur.yml
+announcementPriority: 3
+startMessage: "&6Something massive stirs in the deep..."
+minimumPlayerCount: 1
+chance: 0.002
+breakableMaterials:
+- DEEPSLATE_DIAMOND_ORE
+- DEEPSLATE_GOLD_ORE
+- DEEPSLATE_EMERALD_ORE
+- DEEPSLATE_REDSTONE_ORE
+- DEEPSLATE_LAPIS_ORE
+- ANCIENT_DEBRIS
+eventDuration: 0
+endEventWithBossDeath: true
+eventEndTime: -1
