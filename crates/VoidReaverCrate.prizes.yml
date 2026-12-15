@@ -419,7 +419,7 @@
       Commands:
         - 'give %player% minecraft:netherite_hoe[item_model="framed:bm_wraith_scythe",custom_name={text:"Wraith Scythe",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
     "20":
-      DisplayName: "<bold><dark_purple>Sculk Reaper"
+      DisplayName: "<bold><dark_purple>Sculk Hoe"
       DisplayItem: "netherite_hoe"
       Settings:
         Model:
@@ -435,7 +435,7 @@
         - "mending:1"
       Weight: 5
       Commands:
-        - 'give %player% minecraft:netherite_hoe[item_model="framed:bm_sculk_scythe",custom_name={text:"Sculk Reaper",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
+        - 'give %player% minecraft:netherite_hoe[item_model="framed:bm_sculk_scythe",custom_name={text:"Sculk Hoe",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
     "21":
       DisplayName: "<bold><dark_purple>Requiem of the Ninth Abyss"
       DisplayItem: "netherite_hoe"
