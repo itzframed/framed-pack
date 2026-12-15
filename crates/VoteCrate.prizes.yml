@@ -1,30 +1,30 @@
   Prizes:
     "80":
-      DisplayName: "<bold><green>Thornbloom, the Verdant Sabre"
-      DisplayItem: "diamond_sword"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "bm_floral_sabre"
+      DisplayName: "<bold><gold>Netherite Sword"
+      DisplayItem: "netherite_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<gold><bold>✦ MYTHIC ✦</bold> <reset><gray>- 0.1% chance"
-        - "<dark_gray><italic>Grown from the first rose of spring"
-        - "<gray>Ability: <white>Venom Bloom"
-        - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
+        - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 0.1% chance"
+        - "<gray>Maxed vanilla enchants · unbreakable"
       DisplayEnchantments:
-        - "sharpness:7"
-      Weight: 0.12312
+        - "sharpness:5"
+        - "fire_aspect:2"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "knockback:2"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 0.13413
       Commands:
-        - 'give %player% minecraft:diamond_sword[item_model="framed:bm_floral_sabre",custom_name={text:"Thornbloom, the Verdant Sabre",color:"green",bold:true,italic:false},custom_data={fwa:"nature"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Grown from the first rose of spring",color:"dark_gray",italic:true},{text:"Ability: Venom Bloom",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:venom":3},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Thornbloom, the Verdant Sabre","color":"green","bold":true},{"text":" from the Vote Crate! (0.1%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_sword[custom_name={text:"Netherite Sword",color:"gold",bold:true,italic:false},custom_data={fwp:"holy",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false}],enchantments={sharpness:5,fire_aspect:2,looting:3,sweeping_edge:3,knockback:2,unbreaking:3,mending:1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Netherite Sword","color":"gold","bold":true},{"text":" from the Vote Crate! (0.1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
       DisplayName: "<white>Iron Helmet"
       DisplayItem: "iron_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.7% chance"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       DisplayEnchantments:
         - "protection:2"
       Weight: 7
@@ -35,7 +35,7 @@
       DisplayItem: "iron_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.7% chance"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       DisplayEnchantments:
         - "protection:2"
       Weight: 7
@@ -46,7 +46,7 @@
       DisplayItem: "iron_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.7% chance"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       DisplayEnchantments:
         - "protection:2"
       Weight: 7
@@ -57,177 +57,200 @@
       DisplayItem: "iron_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.7% chance"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       DisplayEnchantments:
         - "protection:2"
       Weight: 7
       Commands:
         - 'give %player% minecraft:iron_boots[enchantments={protection:2}] 1'
     "5":
-      DisplayName: "<bold><green>Verdant Blade"
+      DisplayName: "<white>Iron Sword"
       DisplayItem: "iron_sword"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_nature_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
-        - "<dark_gray><italic>Leaves whisper where it cuts"
+        - "<green>Uncommon <reset><gray>- 6% chance"
       DisplayEnchantments:
-        - "sharpness:3"
+        - "sharpness:2"
+        - "unbreaking:2"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:iron_sword[item_model="framed:fw_nature_sword",custom_name={text:"Verdant Blade",color:"green",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Leaves whisper where it cuts",color:"dark_gray",italic:true}],enchantments={sharpness:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:iron_sword[enchantments={sharpness:2,unbreaking:2}] 1'
     "6":
-      DisplayName: "<bold><green>Verdant Pick"
+      DisplayName: "<white>Iron Pickaxe"
       DisplayItem: "iron_pickaxe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_viridian_pickaxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
-        - "<dark_gray><italic>Roots through stone like a vine"
+        - "<green>Uncommon <reset><gray>- 6% chance"
       DisplayEnchantments:
         - "efficiency:3"
+        - "unbreaking:2"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:iron_pickaxe[item_model="framed:fw_viridian_pickaxe",custom_name={text:"Verdant Pick",color:"green",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Roots through stone like a vine",color:"dark_gray",italic:true}],enchantments={efficiency:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:iron_pickaxe[enchantments={efficiency:3,unbreaking:2}] 1'
     "7":
-      DisplayName: "<bold><green>Verdant Spade"
+      DisplayName: "<white>Iron Shovel"
       DisplayItem: "iron_shovel"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_viridian_shovel"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.9% chance"
+        - "<green>Uncommon <reset><gray>- 4.5% chance"
       DisplayEnchantments:
         - "efficiency:3"
+        - "unbreaking:2"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:iron_shovel[item_model="framed:fw_viridian_shovel",custom_name={text:"Verdant Spade",color:"green",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:iron_shovel[enchantments={efficiency:3,unbreaking:2}] 1'
     "8":
-      DisplayName: "<bold><green>Verdant Hatchet"
+      DisplayName: "<white>Iron Axe"
       DisplayItem: "iron_axe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_viridian_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.9% chance"
+        - "<green>Uncommon <reset><gray>- 4.5% chance"
       DisplayEnchantments:
-        - "sharpness:3"
+        - "sharpness:2"
+        - "efficiency:3"
+        - "unbreaking:2"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:iron_axe[item_model="framed:fw_viridian_greataxe",custom_name={text:"Verdant Hatchet",color:"green",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:3,efficiency:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:iron_axe[enchantments={sharpness:2,efficiency:3,unbreaking:2}] 1'
     "9":
-      DisplayName: "<bold><green>Verdant Rod"
+      DisplayName: "<white>Diamond Sword"
+      DisplayItem: "diamond_sword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
+      DisplayEnchantments:
+        - "sharpness:3"
+        - "unbreaking:3"
+      Weight: 3
+      Commands:
+        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:3,unbreaking:3}] 1'
+    "10":
+      DisplayName: "<white>Diamond Pickaxe"
+      DisplayItem: "diamond_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
+      DisplayEnchantments:
+        - "efficiency:4"
+        - "unbreaking:3"
+      Weight: 3
+      Commands:
+        - 'give %player% minecraft:diamond_pickaxe[enchantments={efficiency:4,unbreaking:3}] 1'
+    "11":
+      DisplayName: "<white>Fishing Rod"
       DisplayItem: "fishing_rod"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.9% chance"
-        - "<dark_gray><italic>Placeholder model until a rod pack is added"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       DisplayEnchantments:
-        - "luck_of_the_sea:2"
-      Weight: 6
+        - "luck_of_the_sea:3"
+        - "lure:3"
+        - "unbreaking:3"
+      Weight: 7
       Commands:
-        - 'give %player% minecraft:fishing_rod[custom_name={text:"Verdant Rod",color:"green",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:2,lure:2,unbreaking:3,mending:1}] 1'
-    "10":
+        - 'give %player% minecraft:fishing_rod[enchantments={luck_of_the_sea:3,lure:3,unbreaking:3}] 1'
+    "12":
       DisplayName: "<white>3x Golden Apple"
       DisplayItem: "golden_apple"
       DisplayAmount: 3
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.7% chance"
+        - "<green>Uncommon <reset><gray>- 5.2% chance"
       Weight: 7
       Commands:
         - 'give %player% minecraft:golden_apple 3'
-    "11":
+    "13":
       DisplayName: "<white>Totem Of Undying"
       DisplayItem: "totem_of_undying"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 2.4% chance"
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
       Weight: 3
       Commands:
         - 'give %player% minecraft:totem_of_undying 1'
-    "12":
+    "14":
       DisplayName: "<white>Enchanted Book"
       DisplayItem: "enchanted_book"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.1% chance"
+        - "<aqua>Rare <reset><gray>- 3.7% chance"
       DisplayEnchantments:
         - "efficiency:4"
       Weight: 5
       Commands:
         - 'give %player% minecraft:enchanted_book[stored_enchantments={efficiency:4}] 1'
-    "13":
+    "15":
       DisplayName: "<white>Enchanted Book"
       DisplayItem: "enchanted_book"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.1% chance"
+        - "<aqua>Rare <reset><gray>- 3.7% chance"
       DisplayEnchantments:
         - "unbreaking:3"
       Weight: 5
       Commands:
         - 'give %player% minecraft:enchanted_book[stored_enchantments={unbreaking:3}] 1'
-    "14":
+    "16":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 3% chance"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={protection:3}] 1'
+    "17":
       DisplayName: "<white>16x Iron Ingot"
       DisplayItem: "iron_ingot"
       DisplayAmount: 16
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 6% chance"
       Weight: 8
       Commands:
         - 'give %player% minecraft:iron_ingot 16'
-    "15":
+    "18":
       DisplayName: "<white>4x Diamond"
       DisplayItem: "diamond"
       DisplayAmount: 4
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.9% chance"
+        - "<green>Uncommon <reset><gray>- 4.5% chance"
       Weight: 6
       Commands:
         - 'give %player% minecraft:diamond 4'
-    "16":
+    "19":
       DisplayName: "<white>8x Emerald"
       DisplayItem: "emerald"
       DisplayAmount: 8
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.9% chance"
+        - "<green>Uncommon <reset><gray>- 4.5% chance"
       Weight: 6
       Commands:
         - 'give %player% minecraft:emerald 8'
-    "17":
+    "20":
       DisplayName: "<white>16x Experience Bottle"
       DisplayItem: "experience_bottle"
       DisplayAmount: 16
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 6% chance"
       Weight: 8
       Commands:
         - 'give %player% minecraft:experience_bottle 16'
-    "18":
+    "21":
       DisplayName: "<white>24x Cooked Beef"
       DisplayItem: "cooked_beef"
       DisplayAmount: 24
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 6% chance"
       Weight: 8
       Commands:
         - 'give %player% minecraft:cooked_beef 24'
-    "19":
+    "22":
       DisplayName: "<white>8x Ender Pearl"
       DisplayItem: "ender_pearl"
       DisplayAmount: 8
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.1% chance"
+        - "<aqua>Rare <reset><gray>- 3.7% chance"
       Weight: 5
       Commands:
         - 'give %player% minecraft:ender_pearl 8'
