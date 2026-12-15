@@ -1,0 +1,221 @@
+Crate:
+  CrateType: CSGO
+  StartingKeys: 0
+  RequiredKeys: 1
+  Max-Mass-Open: 36
+  InGUI: true
+  Slot: 24
+  OpeningBroadCast: true
+  BroadCast: "%prefix%<bold><#9fe3ff>%player%</bold><reset> <gray>is opening an <bold><#9fe3ff>Angel Crate."
+  opening-command:
+    toggle: false
+    commands:
+      - "put your command here."
+  sound:
+    cycle-sound:
+      toggle: true
+      value: "block.amethyst_block.chime"
+      volume: 0.6
+      pitch: 1.4
+    click-sound:
+      toggle: true
+      value: "ui.button.click"
+      volume: 1.0
+      pitch: 1.0
+    stop-sound:
+      toggle: true
+      value: "ui.toast.challenge_complete"
+      volume: 1.0
+      pitch: 1.0
+  Prize-Message:
+    - "<gray>You have won <#9fe3ff>%reward% <gray>from <#9fe3ff>%crate%."
+  Prize-Commands: []
+  Settings:
+    Tracking-Crate-Opening: true
+    Knock-Back: true
+    Disabled-Worlds: []
+    Requirements:
+      Key:
+        Sound:
+          Toggle: true
+          Name: "entity.villager.no"
+    Broadcast:
+      Toggle: false
+      Messages:
+        - "<#9fe3ff>%player% won <white>%reward%<#9fe3ff> from the Angel Crate!"
+      Permission: ""
+  Item: "beacon"
+  Model:
+    Namespace: "framed"
+    Id: "crate_angel"
+  Custom-Model-Data: -1
+  Glowing: "add_glow"
+  Name: "<bold><#9fe3ff>Angel Crate</bold>"
+  Lore:
+    - "<gray>Armour of the Reverent host."
+    - "<gray>You have <gold>%keys% keys<gray>."
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    Name: "<#9fe3ff>Angel Crate Preview"
+    Toggle: true
+    Rows: 6
+    Glass:
+      Toggle: true
+      Name: " "
+      Item: "light_blue_stained_glass_pane"
+  PhysicalKey:
+    Name: "<bold><#9fe3ff>Angel Key</bold>"
+    Lore:
+      - "<gray>A feather of light opens the Angel Crate."
+    Item: "feather"
+    Model:
+      Namespace: "framed"
+      Id: "key_angel"
+    Glowing: "add_glow"
+  Hologram:
+    Toggle: true
+    Height: 1.5
+    Range: 8
+    Update-Interval: -1
+    Color: "transparent"
+    TextShadow: false
+    Message:
+      - "<bold><#9fe3ff>Angel Crate</bold>"
+      - "<gray>Reverent set · Sunbreak 1%"
+  Prizes:
+    "80":
+      DisplayName: "<bold><yellow>Sunbreak, Wrath of the Seraphim"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_sunbreak"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ MYTHIC ✦</bold> <reset><gray>- 1% chance"
+        - "<dark_gray><italic>Where it falls, the dawn follows"
+        - "<gray>Ability: <white>Radiant Smite"
+        - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
+      DisplayEnchantments:
+        - "sharpness:7"
+      Weight: 1.0101
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_sunbreak",custom_name={text:"Sunbreak, Wrath of the Seraphim",color:"yellow",bold:true,italic:false},custom_data={fwa:"holy"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Where it falls, the dawn follows",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Sunbreak, Wrath of the Seraphim","color":"yellow","bold":true},{"text":" from the Angel Crate! (1%)","color":"gray"}]'
+        - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
+    "1":
+      DisplayName: "<bold><yellow>Heavenly Mantle Helmet"
+      DisplayItem: "netherite_helmet"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_helmet"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
+      DisplayEnchantments:
+        - "protection:10"
+      Weight: 16
+      Commands:
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_helmet",equippable={slot:"head"},custom_name={text:"Heavenly Mantle Helmet",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Helmet","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+    "2":
+      DisplayName: "<bold><yellow>Heavenly Mantle Chestplate"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
+      DisplayEnchantments:
+        - "protection:10"
+      Weight: 16
+      Commands:
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Chestplate",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Chestplate","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+    "3":
+      DisplayName: "<bold><yellow>Heavenly Mantle Leggings"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
+      DisplayEnchantments:
+        - "protection:10"
+      Weight: 16
+      Commands:
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_leggings",equippable={slot:"legs",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Leggings",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Leggings","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+    "4":
+      DisplayName: "<bold><yellow>Heavenly Mantle Boots"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
+      DisplayEnchantments:
+        - "protection:10"
+      Weight: 16
+      Commands:
+        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_boots",equippable={slot:"feet",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Boots",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Boots","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+    "5":
+      DisplayName: "<bold><aqua>Divine Justice"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_divine_justice"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
+        - "<dark_gray><italic>Judgement given steel"
+        - "<gray>Ability: <white>Radiant Smite"
+      DisplayEnchantments:
+        - "sharpness:7"
+      Weight: 12
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_divine_justice",custom_name={text:"Divine Justice",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy"},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"Judgement given steel",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Divine Justice","color":"aqua","bold":true},{"text":" from the Angel Crate! (11.9%)","color":"gray"}]'
+    "6":
+      DisplayName: "<bold><aqua>Seraph's Pick"
+      DisplayItem: "netherite_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "angel_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
+        - "<dark_gray><italic>It strikes like falling light"
+      DisplayEnchantments:
+        - "efficiency:5"
+      Weight: 12
+      Commands:
+        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:angel_pickaxe",custom_name={text:"Seraph''s Pick",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"It strikes like falling light",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":3,"excellentenchants:smelter":1,"excellentenchants:telekinesis":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Seraph''s Pick","color":"aqua","bold":true},{"text":" from the Angel Crate! (11.9%)","color":"gray"}]'
+    "7":
+      DisplayName: "<bold><aqua>Halo Bow"
+      DisplayItem: "bow"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "angel_bow"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ Mythic</bold> <reset><gray>- 11.9% chance"
+        - "<dark_gray><italic>Drawn on a string of dawnlight"
+      DisplayEnchantments:
+        - "power:5"
+      Weight: 12
+      Commands:
+        - 'give %player% minecraft:bow[item_model="framed:angel_bow",custom_name={text:"Halo Bow",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false},{text:"Drawn on a string of dawnlight",color:"dark_gray",italic:true}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:electrified_arrows":2,"excellentenchants:sniper":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Halo Bow","color":"aqua","bold":true},{"text":" from the Angel Crate! (11.9%)","color":"gray"}]'

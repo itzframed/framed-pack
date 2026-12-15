@@ -1,0 +1,243 @@
+Crate:
+  CrateType: CSGO
+  StartingKeys: 0
+  RequiredKeys: 1
+  Max-Mass-Open: 36
+  InGUI: true
+  Slot: 22
+  OpeningBroadCast: true
+  BroadCast: "%prefix%<bold><#ff9d00>%player%</bold><reset> <gray>is opening an <bold><#ff9d00>Arsenal Crate."
+  opening-command:
+    toggle: false
+    commands:
+      - "put your command here."
+  sound:
+    cycle-sound:
+      toggle: true
+      value: "block.anvil.use"
+      volume: 0.6
+      pitch: 1.4
+    click-sound:
+      toggle: true
+      value: "ui.button.click"
+      volume: 1.0
+      pitch: 1.0
+    stop-sound:
+      toggle: true
+      value: "entity.player.levelup"
+      volume: 1.0
+      pitch: 1.0
+  Prize-Message:
+    - "<gray>You have won <#ff9d00>%reward% <gray>from <#ff9d00>%crate%."
+  Prize-Commands: []
+  Settings:
+    Tracking-Crate-Opening: true
+    Knock-Back: true
+    Disabled-Worlds: []
+    Requirements:
+      Key:
+        Sound:
+          Toggle: true
+          Name: "entity.villager.no"
+    Broadcast:
+      Toggle: false
+      Messages:
+        - "<#ff9d00>%player% forged <white>%reward%<#ff9d00> from the Arsenal Crate!"
+      Permission: ""
+  Item: "smithing_table"
+  Model:
+    Namespace: "framed"
+    Id: "crate_arsenal"
+  Custom-Model-Data: -1
+  Glowing: "add_glow"
+  Name: "<bold><#ff9d00>Arsenal Crate</bold>"
+  Lore:
+    - "<gray>Rotating weapons. New set every 6 months."
+    - "<gray>You have <gold>%keys% keys<gray>."
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    Name: "<#ff9d00>Arsenal Crate Preview"
+    Toggle: true
+    Rows: 6
+    Glass:
+      Toggle: true
+      Name: " "
+      Item: "orange_stained_glass_pane"
+  PhysicalKey:
+    Name: "<bold><#ff9d00>Arsenal Key</bold>"
+    Lore:
+      - "<gray>Opens the Arsenal Crate."
+    Item: "iron_nugget"
+    Model:
+      Namespace: "framed"
+      Id: "key_arsenal"
+    Glowing: "add_glow"
+  Hologram:
+    Toggle: true
+    Height: 1.5
+    Range: 8
+    Update-Interval: -1
+    Color: "transparent"
+    TextShadow: false
+    Message:
+      - "<bold><#ff9d00>Arsenal Crate</bold>"
+      - "<gray>Season I weapons"
+  Prizes:
+    "80":
+      DisplayName: "<bold><gold>Phoenix Grace, Ember of Rebirth"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_pheonix_grace"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ MYTHIC ✦</bold> <reset><gray>- 1% chance"
+        - "<dark_gray><italic>It burned, it fell, it rose again"
+        - "<gray>Ability: <white>Ember Strike"
+        - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
+      DisplayEnchantments:
+        - "sharpness:7"
+      Weight: 0.84848
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_pheonix_grace",custom_name={text:"Phoenix Grace, Ember of Rebirth",color:"gold",bold:true,italic:false},custom_data={fwa:"fire"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"It burned, it fell, it rose again",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Phoenix Grace, Ember of Rebirth","color":"gold","bold":true},{"text":" from the Arsenal Crate! (1%)","color":"gray"}]'
+        - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
+    "1":
+      DisplayName: "<bold><gold>Emberforged Juggernaut Helmet"
+      DisplayItem: "netherite_helmet"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_helmet"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "protection:6"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:juggernaut_ember_helmet",equippable={slot:"head"},custom_name={text:"Emberforged Juggernaut Helmet",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+    "2":
+      DisplayName: "<bold><gold>Emberforged Juggernaut Chestplate"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "protection:6"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:juggernaut_ember_chestplate",equippable={slot:"chest",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Juggernaut Chestplate",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "3":
+      DisplayName: "<bold><gold>Emberforged Juggernaut Leggings"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "protection:6"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:juggernaut_ember_leggings",equippable={slot:"legs",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Juggernaut Leggings",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "4":
+      DisplayName: "<bold><gold>Emberforged Juggernaut Boots"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "protection:6"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_boots[item_model="framed:juggernaut_ember_boots",equippable={slot:"feet",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Juggernaut Boots",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+    "5":
+      DisplayName: "<white>Diamond Sword"
+      DisplayItem: "diamond_sword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 11.8% chance"
+      DisplayEnchantments:
+        - "sharpness:5"
+        - "unbreaking:3"
+        - "looting:2"
+      Weight: 10
+      Commands:
+        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
+    "6":
+      DisplayName: "<white>Diamond Axe"
+      DisplayItem: "diamond_axe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "sharpness:5"
+        - "unbreaking:3"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:diamond_axe[enchantments={sharpness:5,unbreaking:3}] 1'
+    "7":
+      DisplayName: "<white>Bow"
+      DisplayItem: "bow"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 9.4% chance"
+      DisplayEnchantments:
+        - "power:5"
+        - "unbreaking:3"
+        - "infinity:1"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:bow[enchantments={power:5,unbreaking:3,infinity:1}] 1'
+    "8":
+      DisplayName: "<white>Crossbow"
+      DisplayItem: "crossbow"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.1% chance"
+      DisplayEnchantments:
+        - "quick_charge:3"
+        - "multishot:1"
+        - "unbreaking:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:crossbow[enchantments={quick_charge:3,multishot:1,unbreaking:3}] 1'
+    "9":
+      DisplayName: "<white>Netherite Ingot"
+      DisplayItem: "netherite_ingot"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.1% chance"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_ingot 1'
+    "10":
+      DisplayName: "<white>32x Arrow"
+      DisplayItem: "arrow"
+      DisplayAmount: 32
+      DisplayLore:
+        - "<white>Common <reset><gray>- 11.8% chance"
+      Weight: 10
+      Commands:
+        - 'give %player% minecraft:arrow 32'
+    "11":
+      DisplayName: "<white>Enchanted Golden Apple"
+      DisplayItem: "enchanted_golden_apple"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 4.7% chance"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:enchanted_golden_apple 1'
