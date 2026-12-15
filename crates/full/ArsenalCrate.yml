@@ -98,7 +98,7 @@ Crate:
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.84848
+      Weight: 0.9899
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_pheonix_grace",custom_name={text:"Phoenix Grace, Ember of Rebirth",color:"gold",bold:true,italic:false},custom_data={fwa:"fire"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"It burned, it fell, it rose again",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Phoenix Grace, Ember of Rebirth","color":"gold","bold":true},{"text":" from the Arsenal Crate! (1%)","color":"gray"}]'
@@ -112,7 +112,7 @@ Crate:
           Id: "juggernaut_ember_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -127,7 +127,7 @@ Crate:
           Id: "juggernaut_ember_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -142,7 +142,7 @@ Crate:
           Id: "juggernaut_ember_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
@@ -157,43 +157,83 @@ Crate:
           Id: "juggernaut_ember_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
       DisplayEnchantments:
         - "protection:6"
       Weight: 8
       Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:juggernaut_ember_boots",equippable={slot:"feet",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Juggernaut Boots",color:"gold",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
-      DisplayName: "<white>Diamond Sword"
+      DisplayName: "<bold><gold>Flamberge"
       DisplayItem: "diamond_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_flamberge"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.8% chance"
+        - "<white>Common <reset><gray>- 10.1% chance"
+        - "<dark_gray><italic>A flame-shaped blade that never cools"
+        - "<gray>Ability: <white>Ember Strike"
       DisplayEnchantments:
-        - "sharpness:5"
-        - "unbreaking:3"
-        - "looting:2"
+        - "sharpness:6"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_flamberge",custom_name={text:"Flamberge",color:"gold",bold:true,italic:false},custom_data={fwa:"fire"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"A flame-shaped blade that never cools",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,looting:2,fire_aspect:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
     "6":
-      DisplayName: "<white>Diamond Axe"
+      DisplayName: "<bold><gold>Gilded Phoenix Greataxe"
       DisplayItem: "diamond_axe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_gilded_phoenix_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
+        - "<dark_gray><italic>Reborn at every swing"
+        - "<gray>Ability: <white>Ember Strike"
       DisplayEnchantments:
-        - "sharpness:5"
-        - "unbreaking:3"
+        - "sharpness:6"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_axe[enchantments={sharpness:5,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_gilded_phoenix_greataxe",custom_name={text:"Gilded Phoenix Greataxe",color:"gold",bold:true,italic:false},custom_data={fwa:"fire"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Reborn at every swing",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
     "7":
+      DisplayName: "<bold><red>Demon-Blood Pick"
+      DisplayItem: "diamond_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_demons_blood_pick"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 8.1% chance"
+        - "<dark_gray><italic>Still warm from the forge"
+      DisplayEnchantments:
+        - "efficiency:5"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_demons_blood_pick",custom_name={text:"Demon-Blood Pick",color:"red",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Still warm from the forge",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3}] 1'
+    "8":
+      DisplayName: "<bold><red>Demon-Blood Shovel"
+      DisplayItem: "diamond_shovel"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_demons_blood_shovel"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.1% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_demons_blood_shovel",custom_name={text:"Demon-Blood Shovel",color:"red",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3}] 1'
+    "9":
       DisplayName: "<white>Bow"
       DisplayItem: "bow"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.1% chance"
       DisplayEnchantments:
         - "power:5"
         - "unbreaking:3"
@@ -201,12 +241,12 @@ Crate:
       Weight: 8
       Commands:
         - 'give %player% minecraft:bow[enchantments={power:5,unbreaking:3,infinity:1}] 1'
-    "8":
+    "10":
       DisplayName: "<white>Crossbow"
       DisplayItem: "crossbow"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.1% chance"
+        - "<green>Uncommon <reset><gray>- 6.1% chance"
       DisplayEnchantments:
         - "quick_charge:3"
         - "multishot:1"
@@ -214,30 +254,30 @@ Crate:
       Weight: 6
       Commands:
         - 'give %player% minecraft:crossbow[enchantments={quick_charge:3,multishot:1,unbreaking:3}] 1'
-    "9":
+    "11":
       DisplayName: "<white>Netherite Ingot"
       DisplayItem: "netherite_ingot"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.1% chance"
+        - "<green>Uncommon <reset><gray>- 6.1% chance"
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_ingot 1'
-    "10":
+    "12":
       DisplayName: "<white>32x Arrow"
       DisplayItem: "arrow"
       DisplayAmount: 32
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.8% chance"
+        - "<white>Common <reset><gray>- 10.1% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:arrow 32'
-    "11":
+    "13":
       DisplayName: "<white>Enchanted Golden Apple"
       DisplayItem: "enchanted_golden_apple"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.7% chance"
+        - "<green>Uncommon <reset><gray>- 4% chance"
       Weight: 4
       Commands:
         - 'give %player% minecraft:enchanted_golden_apple 1'

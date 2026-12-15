@@ -99,7 +99,7 @@ Crate:
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.84848
+      Weight: 0.90909
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nocturne",custom_name={text:"Nocturne, Blade of the Moonless Night",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Forged when the moon forgot to rise",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Nocturne, Blade of the Moonless Night","color":"dark_purple","bold":true},{"text":" from the Nitro Booster Crate! (1%)","color":"gray"}]'
@@ -113,7 +113,7 @@ Crate:
           Id: "heavenly_rose_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -128,7 +128,7 @@ Crate:
           Id: "heavenly_rose_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -143,7 +143,7 @@ Crate:
           Id: "heavenly_rose_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
@@ -158,70 +158,92 @@ Crate:
           Id: "heavenly_rose_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
       DisplayEnchantments:
         - "protection:5"
       Weight: 8
       Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_rose_boots",equippable={slot:"feet",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
-      DisplayName: "<white>Diamond Sword"
+      DisplayName: "<bold><light_purple>Amethyst Greatblade"
       DisplayItem: "diamond_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_amethyst_greatblade"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<dark_gray><italic>Cut from a geode that never stopped growing"
       DisplayEnchantments:
-        - "sharpness:4"
-        - "unbreaking:3"
+        - "sharpness:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:4,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_amethyst_greatblade",custom_name={text:"Amethyst Greatblade",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Cut from a geode that never stopped growing",color:"dark_gray",italic:true}],enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
     "6":
-      DisplayName: "<white>Diamond Pickaxe"
+      DisplayName: "<bold><light_purple>Amethyst Greatpick"
       DisplayItem: "diamond_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_amethyst_greatpick"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 8.8% chance"
+        - "<dark_gray><italic>Crystal that sings through ore"
       DisplayEnchantments:
-        - "efficiency:4"
-        - "fortune:2"
-        - "unbreaking:3"
+        - "efficiency:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_pickaxe[enchantments={efficiency:4,fortune:2,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_amethyst_greatpick",custom_name={text:"Amethyst Greatpick",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Crystal that sings through ore",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3}] 1'
     "7":
+      DisplayName: "<bold><light_purple>Amethyst Greatshovel"
+      DisplayItem: "diamond_shovel"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_amethyst_greatshovel"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.6% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_amethyst_greatshovel",custom_name={text:"Amethyst Greatshovel",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3}] 1'
+    "8":
       DisplayName: "<white>8x Diamond"
       DisplayItem: "diamond"
       DisplayAmount: 8
       DisplayLore:
-        - "<white>Common <reset><gray>- 14.1% chance"
+        - "<white>Common <reset><gray>- 13.2% chance"
       Weight: 12
       Commands:
         - 'give %player% minecraft:diamond 8'
-    "8":
+    "9":
       DisplayName: "<white>8x Golden Apple"
       DisplayItem: "golden_apple"
       DisplayAmount: 8
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.8% chance"
+        - "<white>Common <reset><gray>- 11% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:golden_apple 8'
-    "9":
+    "10":
       DisplayName: "<white>32x Experience Bottle"
       DisplayItem: "experience_bottle"
       DisplayAmount: 32
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.8% chance"
+        - "<white>Common <reset><gray>- 11% chance"
       Weight: 10
       Commands:
         - 'give %player% minecraft:experience_bottle 32'
-    "10":
+    "11":
       DisplayName: "<white>Enchanted Golden Apple"
       DisplayItem: "enchanted_golden_apple"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.7% chance"
+        - "<green>Uncommon <reset><gray>- 4.4% chance"
       Weight: 4
       Commands:
         - 'give %player% minecraft:enchanted_golden_apple 1'
