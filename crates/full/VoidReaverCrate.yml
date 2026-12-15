@@ -99,7 +99,7 @@ Crate:
         - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 0.91919
+      Weight: 1.0202
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Soulrender, Reaper of the Hollow Void","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (1%)","color":"gray"}]'
@@ -113,12 +113,12 @@ Crate:
           Id: "sanguine_void_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 5.9% chance"
       DisplayEnchantments:
         - "protection:7"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:sanguine_void_helmet",equippable={slot:"head"},custom_name={text:"Void Sanguine Helmet",color:"dark_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:sanguine_void_helmet",equippable={slot:"head",asset_id:"framed:sanguine_void"},custom_name={text:"Void Sanguine Helmet",color:"dark_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
     "2":
       DisplayName: "<bold><dark_purple>Void Sanguine Chestplate"
       DisplayItem: "netherite_chestplate"
@@ -128,7 +128,7 @@ Crate:
           Id: "sanguine_void_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 5.9% chance"
       DisplayEnchantments:
         - "protection:7"
       Weight: 6
@@ -143,7 +143,7 @@ Crate:
           Id: "sanguine_void_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 5.9% chance"
       DisplayEnchantments:
         - "protection:7"
       Weight: 6
@@ -158,7 +158,7 @@ Crate:
           Id: "sanguine_void_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<green>Uncommon <reset><gray>- 5.9% chance"
       DisplayEnchantments:
         - "protection:7"
       Weight: 6
@@ -173,7 +173,7 @@ Crate:
           Id: "death_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>It has never once been sheathed"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -181,7 +181,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:death_sword",custom_name={text:"Death Sword",color:"dark_red",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"It has never once been sheathed",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,looting:3,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Sword","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Sword","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "6":
       DisplayName: "<bold><dark_red>Death Axe"
       DisplayItem: "netherite_axe"
@@ -191,7 +191,7 @@ Crate:
           Id: "death_axe"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>A skull grins where the blade bites"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -199,7 +199,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:netherite_axe[item_model="framed:death_axe",custom_name={text:"Death Axe",color:"dark_red",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"A skull grins where the blade bites",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Axe","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Axe","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "7":
       DisplayName: "<bold><dark_red>Death Spear"
       DisplayItem: "netherite_spear"
@@ -209,7 +209,7 @@ Crate:
           Id: "death_spear"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>Reach is just another word for fate"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -217,7 +217,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:netherite_spear[item_model="framed:death_spear",custom_name={text:"Death Spear",color:"dark_red",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Reach is just another word for fate",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Spear","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Spear","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "8":
       DisplayName: "<bold><dark_red>Death Bow"
       DisplayItem: "bow"
@@ -227,14 +227,14 @@ Crate:
           Id: "death_bow"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>Every string is a countdown"
       DisplayEnchantments:
         - "power:6"
       Weight: 3
       Commands:
         - 'give %player% minecraft:bow[item_model="framed:death_bow",custom_name={text:"Death Bow",color:"dark_red",bold:true,italic:false},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Every string is a countdown",color:"dark_gray",italic:true}],enchantments={power:6,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:withered_arrows":2,"excellentenchants:darkness_arrows":1}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Bow","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Death Bow","color":"dark_red","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "9":
       DisplayName: "<bold><light_purple>Gravebell Mace"
       DisplayItem: "mace"
@@ -244,7 +244,7 @@ Crate:
           Id: "gravebell_mace"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>The bell tolls once per victim"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -252,7 +252,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:mace[item_model="framed:gravebell_mace",custom_name={text:"Gravebell Mace",color:"light_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"The bell tolls once per victim",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={density:5,breach:4,wind_burst:3,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Gravebell Mace","color":"light_purple","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Gravebell Mace","color":"light_purple","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "10":
       DisplayName: "<bold><dark_purple>Dreaded Blade"
       DisplayItem: "netherite_sword"
@@ -262,7 +262,7 @@ Crate:
           Id: "dreaded_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>It hums with something that should not wake"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -270,7 +270,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:dreaded_blade",custom_name={text:"Dreaded Blade",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"It hums with something that should not wake",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Dreaded Blade","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Dreaded Blade","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "11":
       DisplayName: "<bold><dark_purple>Nightfall Bow"
       DisplayItem: "bow"
@@ -280,14 +280,14 @@ Crate:
           Id: "nightfall_bow"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>Its arrows leave no shadow"
       DisplayEnchantments:
         - "power:5"
       Weight: 3
       Commands:
         - 'give %player% minecraft:bow[item_model="framed:nightfall_bow",custom_name={text:"Nightfall Bow",color:"dark_purple",bold:true,italic:false},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Its arrows leave no shadow",color:"dark_gray",italic:true}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:withered_arrows":2,"excellentenchants:darkness_arrows":1}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Nightfall Bow","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Nightfall Bow","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "12":
       DisplayName: "<bold><dark_purple>Voidpiercer"
       DisplayItem: "netherite_spear"
@@ -297,7 +297,7 @@ Crate:
           Id: "voidpiercer_spear"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.3% chance"
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
         - "<dark_gray><italic>It pierces the space between worlds"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
@@ -305,7 +305,7 @@ Crate:
       Weight: 3
       Commands:
         - 'give %player% minecraft:netherite_spear[item_model="framed:voidpiercer_spear",custom_name={text:"Voidpiercer",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"It pierces the space between worlds",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:5,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Voidpiercer","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (3.3%)","color":"gray"}]'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Voidpiercer","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (2.9%)","color":"gray"}]'
     "13":
       DisplayName: "<bold><dark_purple>Grimhew"
       DisplayItem: "netherite_axe"
@@ -315,14 +315,15 @@ Crate:
           Id: "grimhew_axe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.4% chance"
+        - "<aqua>Rare <reset><gray>- 3.9% chance"
         - "<dark_gray><italic>Hews tree and bone alike"
         - "<gray>Ability: <white>Void Rot"
       DisplayEnchantments:
         - "sharpness:5"
       Weight: 4
       Commands:
-        - 'give %player% minecraft:netherite_axe[item_model="framed:grimhew_axe",custom_name={text:"Grimhew",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Hews tree and bone alike",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:5,efficiency:5,unbreaking:3,mending:1,"excellentenchants:treefeller":1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
+        - 'give %player% minecraft:netherite_axe[item_model="framed:grimhew_axe",custom_name={text:"Grimhew",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Hews tree and bone alike",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:5,efficiency:5,unbreaking:3,mending:1,"excellentenchants:treefeller":1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Grimhew","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (3.9%)","color":"gray"}]'
     "14":
       DisplayName: "<bold><dark_purple>Gravedigger"
       DisplayItem: "netherite_pickaxe"
@@ -332,13 +333,14 @@ Crate:
           Id: "gravedigger_pickaxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.4% chance"
+        - "<aqua>Rare <reset><gray>- 3.9% chance"
         - "<dark_gray><italic>Digs graves for ore and foe"
       DisplayEnchantments:
         - "efficiency:5"
       Weight: 4
       Commands:
-        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:gravedigger_pickaxe",custom_name={text:"Gravedigger",color:"dark_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Digs graves for ore and foe",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":2,"excellentenchants:smelter":1}] 1'
+        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:gravedigger_pickaxe",custom_name={text:"Gravedigger",color:"dark_purple",bold:true,italic:false},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Digs graves for ore and foe",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":2,"excellentenchants:smelter":1}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Gravedigger","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (3.9%)","color":"gray"}]'
     "15":
       DisplayName: "<bold><dark_purple>Void Reaver Shovel"
       DisplayItem: "netherite_shovel"
@@ -348,7 +350,7 @@ Crate:
           Id: "void_reaver_shovel"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.4% chance"
+        - "<green>Uncommon <reset><gray>- 4.9% chance"
       DisplayEnchantments:
         - "efficiency:5"
       Weight: 5
@@ -363,45 +365,76 @@ Crate:
           Id: "void_reaver_rod"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.4% chance"
+        - "<green>Uncommon <reset><gray>- 4.9% chance"
       DisplayEnchantments:
         - "luck_of_the_sea:3"
       Weight: 5
       Commands:
         - 'give %player% minecraft:fishing_rod[item_model="framed:void_reaver_rod",custom_name={text:"Void Reaver Rod",color:"dark_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={luck_of_the_sea:3,lure:3,unbreaking:3,mending:1}] 1'
     "17":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 3.9% chance"
+      DisplayEnchantments:
+        - "mending:1"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={mending:1}] 1'
+    "18":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.9% chance"
+      DisplayEnchantments:
+        - "sharpness:5"
+      Weight: 3
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={sharpness:5}] 1'
+    "19":
       DisplayName: "<white>2x Netherite Ingot"
       DisplayItem: "netherite_ingot"
       DisplayAmount: 2
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
-      Weight: 6
+        - "<green>Uncommon <reset><gray>- 4.9% chance"
+      Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_ingot 2'
-    "18":
+    "20":
       DisplayName: "<white>16x Ender Pearl"
       DisplayItem: "ender_pearl"
       DisplayAmount: 16
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.7% chance"
-      Weight: 8
+        - "<green>Uncommon <reset><gray>- 6.9% chance"
+      Weight: 7
       Commands:
         - 'give %player% minecraft:ender_pearl 16'
-    "19":
-      DisplayName: "<white>Totem Of Undying"
-      DisplayItem: "totem_of_undying"
-      DisplayAmount: 1
+    "21":
+      DisplayName: "<white>4x Shulker Shell"
+      DisplayItem: "shulker_shell"
+      DisplayAmount: 4
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.4% chance"
+        - "<green>Uncommon <reset><gray>- 4.9% chance"
       Weight: 5
       Commands:
-        - 'give %player% minecraft:totem_of_undying 1'
-    "20":
+        - 'give %player% minecraft:shulker_shell 4'
+    "22":
       DisplayName: "<white>32x Obsidian"
       DisplayItem: "obsidian"
       DisplayAmount: 32
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.5% chance"
-      Weight: 6
+        - "<green>Uncommon <reset><gray>- 4.9% chance"
+      Weight: 5
       Commands:
         - 'give %player% minecraft:obsidian 32'
+    "23":
+      DisplayName: "<white>32x Experience Bottle"
+      DisplayItem: "experience_bottle"
+      DisplayAmount: 32
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 5.9% chance"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:experience_bottle 32'

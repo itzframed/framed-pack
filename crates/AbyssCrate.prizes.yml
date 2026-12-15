@@ -9,7 +9,7 @@
         - "<gray>Impaling VII · Loyalty III · maxed · unbreakable"
       DisplayEnchantments:
         - "impaling:7"
-      Weight: 0.94949
+      Weight: 1.08081
       Commands:
         - 'give %player% minecraft:trident[custom_name={text:"Leviathan Fang",color:"aqua",bold:true,italic:false},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Pulled from something that was still hungry",color:"dark_gray",italic:true}],enchantments={impaling:7,loyalty:3,channeling:1,unbreaking:3,mending:1,looting:3},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Leviathan Fang","color":"aqua","bold":true},{"text":" from the Abyss Crate! (1%)","color":"gray"}]'
@@ -23,12 +23,12 @@
           Id: "anglerfish_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.4% chance"
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
       DisplayEnchantments:
         - "protection:3"
-      Weight: 7
+      Weight: 6
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:anglerfish_helmet",equippable={slot:"head"},custom_name={text:"Anglerfish Helmet",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:anglerfish_helmet",equippable={slot:"head",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Helmet",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
     "2":
       DisplayName: "<bold><aqua>Anglerfish Chestplate"
       DisplayItem: "netherite_chestplate"
@@ -38,10 +38,10 @@
           Id: "anglerfish_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.4% chance"
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
       DisplayEnchantments:
         - "protection:3"
-      Weight: 7
+      Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_chestplate[item_model="framed:anglerfish_chestplate",equippable={slot:"chest",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Chestplate",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
     "3":
@@ -53,10 +53,10 @@
           Id: "anglerfish_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.4% chance"
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
       DisplayEnchantments:
         - "protection:3"
-      Weight: 7
+      Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_leggings[item_model="framed:anglerfish_leggings",equippable={slot:"legs",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Leggings",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
     "4":
@@ -68,87 +68,179 @@
           Id: "anglerfish_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7.4% chance"
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
       DisplayEnchantments:
         - "protection:3"
-      Weight: 7
+      Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:anglerfish_boots",equippable={slot:"feet",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Boots",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
-      DisplayName: "<white>Diamond Sword"
+      DisplayName: "<bold><aqua>Azure Greatsword"
       DisplayItem: "diamond_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_greatsword"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.3% chance"
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
+        - "<dark_gray><italic>Tide-forged and sea-cold"
       DisplayEnchantments:
-        - "sharpness:3"
-        - "unbreaking:3"
+        - "sharpness:4"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true}],enchantments={sharpness:4,unbreaking:3}] 1'
     "6":
-      DisplayName: "<white>Diamond Pickaxe"
-      DisplayItem: "diamond_pickaxe"
+      DisplayName: "<bold><aqua>Azure Greataxe"
+      DisplayItem: "diamond_axe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.3% chance"
+        - "<green>Uncommon <reset><gray>- 4.6% chance"
+      DisplayEnchantments:
+        - "sharpness:4"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:4,efficiency:4,unbreaking:3}] 1'
+    "7":
+      DisplayName: "<bold><aqua>Azure Pickaxe"
+      DisplayItem: "diamond_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
+        - "<dark_gray><italic>Chips coral and bedrock alike"
       DisplayEnchantments:
         - "efficiency:4"
-        - "unbreaking:3"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:diamond_pickaxe[enchantments={efficiency:4,unbreaking:3}] 1'
-    "7":
+        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_azure_pickaxe",custom_name={text:"Azure Pickaxe",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Chips coral and bedrock alike",color:"dark_gray",italic:true}],enchantments={efficiency:4,unbreaking:3}] 1'
+    "8":
+      DisplayName: "<bold><aqua>Azure Shovel"
+      DisplayItem: "diamond_shovel"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_shovel"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 4.6% chance"
+      DisplayEnchantments:
+        - "efficiency:4"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_azure_shovel",custom_name={text:"Azure Shovel",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:4,unbreaking:3}] 1'
+    "9":
+      DisplayName: "<bold><aqua>Abyssal Rod"
+      DisplayItem: "fishing_rod"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.5% chance"
+        - "<dark_gray><italic>Placeholder model until a rod pack is added"
+      DisplayEnchantments:
+        - "luck_of_the_sea:5"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:fishing_rod[custom_name={text:"Abyssal Rod",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:5,lure:3,unbreaking:3,mending:1}] 1'
+    "10":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 3.7% chance"
+      DisplayEnchantments:
+        - "depth_strider:3"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={depth_strider:3}] 1'
+    "11":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 3.7% chance"
+      DisplayEnchantments:
+        - "respiration:3"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={respiration:3}] 1'
+    "12":
+      DisplayName: "<white>Enchanted Book"
+      DisplayItem: "enchanted_book"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.8% chance"
+      DisplayEnchantments:
+        - "loyalty:3"
+      Weight: 3
+      Commands:
+        - 'give %player% minecraft:enchanted_book[stored_enchantments={loyalty:3}] 1'
+    "13":
       DisplayName: "<white>16x Prismarine Shard"
       DisplayItem: "prismarine_shard"
       DisplayAmount: 16
       DisplayLore:
-        - "<white>Common <reset><gray>- 10.5% chance"
-      Weight: 10
+        - "<green>Uncommon <reset><gray>- 6.5% chance"
+      Weight: 7
       Commands:
         - 'give %player% minecraft:prismarine_shard 16'
-    "8":
+    "14":
       DisplayName: "<white>8x Sea Lantern"
       DisplayItem: "sea_lantern"
       DisplayAmount: 8
       DisplayLore:
-        - "<white>Common <reset><gray>- 8.4% chance"
-      Weight: 8
+        - "<green>Uncommon <reset><gray>- 5.6% chance"
+      Weight: 6
       Commands:
         - 'give %player% minecraft:sea_lantern 8'
-    "9":
+    "15":
       DisplayName: "<white>2x Nautilus Shell"
       DisplayItem: "nautilus_shell"
       DisplayAmount: 2
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.3% chance"
-      Weight: 6
+        - "<green>Uncommon <reset><gray>- 4.6% chance"
+      Weight: 5
       Commands:
         - 'give %player% minecraft:nautilus_shell 2'
-    "10":
+    "16":
+      DisplayName: "<white>Heart Of The Sea"
+      DisplayItem: "heart_of_the_sea"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.8% chance"
+      Weight: 3
+      Commands:
+        - 'give %player% minecraft:heart_of_the_sea 1'
+    "17":
       DisplayName: "<white>4x Diamond"
       DisplayItem: "diamond"
       DisplayAmount: 4
       DisplayLore:
-        - "<white>Common <reset><gray>- 10.5% chance"
-      Weight: 10
+        - "<green>Uncommon <reset><gray>- 6.5% chance"
+      Weight: 7
       Commands:
         - 'give %player% minecraft:diamond 4'
-    "11":
-      DisplayName: "<white>3x Golden Apple"
-      DisplayItem: "golden_apple"
-      DisplayAmount: 3
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8.4% chance"
-      Weight: 8
-      Commands:
-        - 'give %player% minecraft:golden_apple 3'
-    "12":
+    "18":
       DisplayName: "<white>16x Experience Bottle"
       DisplayItem: "experience_bottle"
       DisplayAmount: 16
       DisplayLore:
-        - "<white>Common <reset><gray>- 12.6% chance"
-      Weight: 12
+        - "<green>Uncommon <reset><gray>- 7.4% chance"
+      Weight: 8
       Commands:
         - 'give %player% minecraft:experience_bottle 16'
+    "19":
+      DisplayName: "<white>32x Cooked Salmon"
+      DisplayItem: "cooked_salmon"
+      DisplayAmount: 32
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.5% chance"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:cooked_salmon 32'
