@@ -16,7 +16,7 @@
         - "unbreaking:3"
         - "mending:1"
         - "looting:3"
-      Weight: 0.53535
+      Weight: 0.35354
       Commands:
         - 'give %player% minecraft:trident[custom_name={text:"Leviathan Fang",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Pulled from something that was still hungry",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={impaling:7,loyalty:3,channeling:1,unbreaking:3,mending:1,looting:3,"excellentenchants:thunder":3},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Leviathan Fang","color":"aqua","bold":true},{"text":" from the Abyss Crate! (1%)","color":"gray"}]'
@@ -30,7 +30,7 @@
           Id: "heavenly_rose_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 17% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -51,7 +51,7 @@
           Id: "heavenly_rose_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 17% chance"
         - "<gray>Dragon Heart II"
         - "<gray>Regrowth II"
         - "<gray>Fire Shield I"
@@ -72,7 +72,7 @@
           Id: "heavenly_rose_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 17% chance"
         - "<gray>Hardened II"
         - "<gray>Darkness Cloak I"
       DisplayEnchantments:
@@ -92,7 +92,7 @@
           Id: "heavenly_rose_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 17% chance"
         - "<gray>Speed II"
         - "<gray>Rebound I"
       DisplayEnchantments:
@@ -113,14 +113,16 @@
           Id: "fw_azure_greatsword"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 17% chance"
         - "<dark_gray><italic>Tide-forged and sea-cold"
+        - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Thunder III"
       DisplayEnchantments:
         - "sharpness:4"
         - "unbreaking:3"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true}],enchantments={sharpness:4,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:4,unbreaking:3,"excellentenchants:thunder":3}] 1'
     "6":
       DisplayName: "<bold><aqua>Azure Greataxe"
       DisplayItem: "diamond_axe"
@@ -130,59 +132,13 @@
           Id: "fw_azure_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.3% chance"
+        - "<white>Common <reset><gray>- 14.1% chance"
+        - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Thunder III"
       DisplayEnchantments:
         - "sharpness:4"
         - "efficiency:4"
         - "unbreaking:3"
       Weight: 5
       Commands:
-        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={sharpness:4,efficiency:4,unbreaking:3}] 1'
-    "7":
-      DisplayName: "<bold><aqua>Azure Pickaxe"
-      DisplayItem: "diamond_pickaxe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_azure_pickaxe"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
-        - "<dark_gray><italic>Chips coral and bedrock alike"
-      DisplayEnchantments:
-        - "efficiency:4"
-        - "unbreaking:3"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_azure_pickaxe",custom_name={text:"Azure Pickaxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Chips coral and bedrock alike",color:"dark_gray",italic:true}],enchantments={efficiency:4,unbreaking:3}] 1'
-    "8":
-      DisplayName: "<bold><aqua>Azure Shovel"
-      DisplayItem: "diamond_shovel"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_azure_shovel"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 9.3% chance"
-      DisplayEnchantments:
-        - "efficiency:4"
-        - "unbreaking:3"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_azure_shovel",custom_name={text:"Azure Shovel",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={efficiency:4,unbreaking:3}] 1'
-    "9":
-      DisplayName: "<bold><aqua>Abyssal Rod"
-      DisplayItem: "fishing_rod"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 13.1% chance"
-        - "<dark_gray><italic>Placeholder model until a rod pack is added"
-      DisplayEnchantments:
-        - "luck_of_the_sea:5"
-        - "lure:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 7
-      Commands:
-        - 'give %player% minecraft:fishing_rod[custom_name={text:"Abyssal Rod",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:5,lure:3,unbreaking:3,mending:1}] 1'
+        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:4,efficiency:4,unbreaking:3,"excellentenchants:thunder":3}] 1'

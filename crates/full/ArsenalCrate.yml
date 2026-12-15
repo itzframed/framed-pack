@@ -108,7 +108,7 @@ Crate:
         - "fire_aspect:2"
         - "sweeping_edge:3"
         - "knockback:2"
-      Weight: 0.71717
+      Weight: 0.43434
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_pheonix_grace",custom_name={text:"Phoenix Grace, Ember of Rebirth",color:"gold",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"It burned, it fell, it rose again",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Phoenix Grace, Ember of Rebirth","color":"gold","bold":true},{"text":" from the Arsenal Crate! (1%)","color":"gray"}]'
@@ -122,7 +122,7 @@ Crate:
           Id: "sanguine_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
+        - "<white>Common <reset><gray>- 16.1% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -143,7 +143,7 @@ Crate:
           Id: "sanguine_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
+        - "<white>Common <reset><gray>- 16.1% chance"
         - "<gray>Dragon Heart II"
         - "<gray>Regrowth II"
         - "<gray>Fire Shield I"
@@ -164,7 +164,7 @@ Crate:
           Id: "sanguine_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
+        - "<white>Common <reset><gray>- 16.1% chance"
         - "<gray>Hardened II"
         - "<gray>Darkness Cloak I"
       DisplayEnchantments:
@@ -184,7 +184,7 @@ Crate:
           Id: "sanguine_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
+        - "<white>Common <reset><gray>- 16.1% chance"
         - "<gray>Speed II"
         - "<gray>Rebound I"
       DisplayEnchantments:
@@ -205,7 +205,7 @@ Crate:
           Id: "fw_flamberge"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 11.2% chance"
+        - "<white>Common <reset><gray>- 18.4% chance"
         - "<dark_gray><italic>A flame-shaped blade that never cools"
         - "<gray>Ability: <white>Ember Strike"
         - "<gray>Rage II"
@@ -227,7 +227,7 @@ Crate:
           Id: "fw_gilded_phoenix_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
+        - "<white>Common <reset><gray>- 16.1% chance"
         - "<dark_gray><italic>Reborn at every swing"
         - "<gray>Ability: <white>Ember Strike"
         - "<gray>Rage II"
@@ -239,79 +239,3 @@ Crate:
       Weight: 7
       Commands:
         - 'give %player% minecraft:diamond_axe[item_model="framed:fw_gilded_phoenix_greataxe",custom_name={text:"Gilded Phoenix Greataxe",color:"gold",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Reborn at every swing",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
-    "7":
-      DisplayName: "<bold><red>Demon-Blood Pick"
-      DisplayItem: "diamond_pickaxe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_demons_blood_pick"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 9.8% chance"
-        - "<dark_gray><italic>Still warm from the forge"
-      DisplayEnchantments:
-        - "efficiency:5"
-        - "fortune:3"
-        - "unbreaking:3"
-      Weight: 7
-      Commands:
-        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_demons_blood_pick",custom_name={text:"Demon-Blood Pick",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Still warm from the forge",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3}] 1'
-    "8":
-      DisplayName: "<bold><red>Demon-Blood Shovel"
-      DisplayItem: "diamond_shovel"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "fw_demons_blood_shovel"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7% chance"
-      DisplayEnchantments:
-        - "efficiency:5"
-        - "unbreaking:3"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_demons_blood_shovel",custom_name={text:"Demon-Blood Shovel",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3}] 1'
-    "9":
-      DisplayName: "<bold><gold>Forgeborn Rod"
-      DisplayItem: "fishing_rod"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7% chance"
-        - "<dark_gray><italic>Placeholder model until a rod pack is added"
-      DisplayEnchantments:
-        - "luck_of_the_sea:4"
-        - "lure:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:fishing_rod[custom_name={text:"Forgeborn Rod",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:4,lure:3,unbreaking:3,mending:1}] 1'
-    "10":
-      DisplayName: "<white>Bow"
-      DisplayItem: "bow"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8.4% chance"
-      DisplayEnchantments:
-        - "power:5"
-        - "unbreaking:3"
-        - "infinity:1"
-        - "flame:1"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:bow[enchantments={power:5,unbreaking:3,infinity:1,flame:1}] 1'
-    "11":
-      DisplayName: "<white>Crossbow"
-      DisplayItem: "crossbow"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 7% chance"
-      DisplayEnchantments:
-        - "quick_charge:3"
-        - "multishot:1"
-        - "unbreaking:3"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:crossbow[enchantments={quick_charge:3,multishot:1,unbreaking:3}] 1'

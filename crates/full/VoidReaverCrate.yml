@@ -109,96 +109,13 @@ Crate:
         - "fire_aspect:2"
         - "sweeping_edge:3"
         - "knockback:2"
-      Weight: 0.74747
+      Weight: 0.34343
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Soulrender, Reaper of the Hollow Void","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
-      DisplayName: "<bold><dark_purple>Void Sanguine Helmet"
-      DisplayItem: "netherite_helmet"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "sanguine_void_helmet"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8% chance"
-        - "<gray>Night Vision I"
-        - "<gray>Saturation II"
-      DisplayEnchantments:
-        - "protection:7"
-        - "unbreaking:5"
-        - "mending:1"
-        - "respiration:3"
-        - "aqua_affinity:1"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:sanguine_void_helmet",equippable={slot:"head",asset_id:"framed:sanguine_void"},custom_name={text:"Void Sanguine Helmet",color:"dark_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
-    "2":
-      DisplayName: "<bold><dark_purple>Void Sanguine Chestplate"
-      DisplayItem: "netherite_chestplate"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "sanguine_void_chestplate"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8% chance"
-        - "<gray>Dragon Heart II"
-        - "<gray>Regrowth II"
-        - "<gray>Fire Shield I"
-      DisplayEnchantments:
-        - "protection:7"
-        - "unbreaking:5"
-        - "mending:1"
-        - "thorns:3"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:sanguine_void_chestplate",equippable={slot:"chest",asset_id:"framed:sanguine_void"},custom_name={text:"Void Sanguine Chestplate",color:"dark_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
-    "3":
-      DisplayName: "<bold><dark_purple>Void Sanguine Leggings"
-      DisplayItem: "netherite_leggings"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "sanguine_void_leggings"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8% chance"
-        - "<gray>Hardened II"
-        - "<gray>Darkness Cloak I"
-      DisplayEnchantments:
-        - "protection:7"
-        - "unbreaking:5"
-        - "mending:1"
-        - "swift_sneak:3"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:sanguine_void_leggings",equippable={slot:"legs",asset_id:"framed:sanguine_void"},custom_name={text:"Void Sanguine Leggings",color:"dark_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
-    "4":
-      DisplayName: "<bold><dark_purple>Void Sanguine Boots"
-      DisplayItem: "netherite_boots"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "sanguine_void_boots"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<white>Common <reset><gray>- 8% chance"
-        - "<gray>Speed II"
-        - "<gray>Rebound I"
-      DisplayEnchantments:
-        - "protection:7"
-        - "unbreaking:5"
-        - "mending:1"
-        - "feather_falling:4"
-        - "depth_strider:3"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:sanguine_void_boots",equippable={slot:"feet",asset_id:"framed:sanguine_void"},custom_name={text:"Void Sanguine Boots",color:"dark_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
-    "5":
-      DisplayName: "<bold><light_purple>Void Battlemage Helmet"
+      DisplayName: "<bold><light_purple>Voidweaver Hat"
       DisplayItem: "netherite_helmet"
       Settings:
         Model:
@@ -206,7 +123,7 @@ Crate:
           Id: "battlemage_void_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
+        - "<white>Common <reset><gray>- 20.4% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -215,11 +132,11 @@ Crate:
         - "mending:1"
         - "respiration:3"
         - "aqua_affinity:1"
-      Weight: 5
+      Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:battlemage_void_helmet",equippable={slot:"head"},custom_name={text:"Void Battlemage Helmet",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
-    "6":
-      DisplayName: "<bold><light_purple>Void Battlemage Chestplate"
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:battlemage_void_helmet",equippable={slot:"head"},custom_name={text:"Voidweaver Hat",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+    "2":
+      DisplayName: "<bold><light_purple>Voidweaver Robe"
       DisplayItem: "netherite_chestplate"
       Settings:
         Model:
@@ -227,7 +144,7 @@ Crate:
           Id: "battlemage_void_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
+        - "<white>Common <reset><gray>- 20.4% chance"
         - "<gray>Dragon Heart II"
         - "<gray>Regrowth II"
         - "<gray>Fire Shield I"
@@ -236,11 +153,11 @@ Crate:
         - "unbreaking:5"
         - "mending:1"
         - "thorns:3"
-      Weight: 5
+      Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:battlemage_void_chestplate",equippable={slot:"chest",asset_id:"framed:battlemage_void"},custom_name={text:"Void Battlemage Chestplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
-    "7":
-      DisplayName: "<bold><light_purple>Void Battlemage Leggings"
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:battlemage_void_chestplate",equippable={slot:"chest",asset_id:"framed:battlemage_void"},custom_name={text:"Voidweaver Robe",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "3":
+      DisplayName: "<bold><light_purple>Voidweaver Leggings"
       DisplayItem: "netherite_leggings"
       Settings:
         Model:
@@ -248,7 +165,7 @@ Crate:
           Id: "battlemage_void_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
+        - "<white>Common <reset><gray>- 20.4% chance"
         - "<gray>Hardened II"
         - "<gray>Darkness Cloak I"
       DisplayEnchantments:
@@ -256,11 +173,11 @@ Crate:
         - "unbreaking:5"
         - "mending:1"
         - "swift_sneak:3"
-      Weight: 5
+      Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:battlemage_void_leggings",equippable={slot:"legs",asset_id:"framed:battlemage_void"},custom_name={text:"Void Battlemage Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
-    "8":
-      DisplayName: "<bold><light_purple>Void Battlemage Boots"
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:battlemage_void_leggings",equippable={slot:"legs",asset_id:"framed:battlemage_void"},custom_name={text:"Voidweaver Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "4":
+      DisplayName: "<bold><light_purple>Voidweaver Boots"
       DisplayItem: "netherite_boots"
       Settings:
         Model:
@@ -268,7 +185,7 @@ Crate:
           Id: "battlemage_void_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
+        - "<white>Common <reset><gray>- 20.4% chance"
         - "<gray>Speed II"
         - "<gray>Rebound I"
       DisplayEnchantments:
@@ -277,10 +194,10 @@ Crate:
         - "mending:1"
         - "feather_falling:4"
         - "depth_strider:3"
-      Weight: 5
+      Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:battlemage_void_boots",equippable={slot:"feet",asset_id:"framed:battlemage_void"},custom_name={text:"Void Battlemage Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
-    "9":
+        - 'give %player% minecraft:netherite_boots[item_model="framed:battlemage_void_boots",equippable={slot:"feet",asset_id:"framed:battlemage_void"},custom_name={text:"Voidweaver Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:7,unbreaking:5,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+    "5":
       DisplayName: "<bold><light_purple>Gravebell Mace"
       DisplayItem: "mace"
       Settings:
@@ -289,7 +206,7 @@ Crate:
           Id: "gravebell_mace"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4% chance"
+        - "<white>Common <reset><gray>- 8.7% chance"
         - "<dark_gray><italic>The bell tolls once per victim"
         - "<gray>Ability: <white>Void Rot"
         - "<gray>Wither III"
@@ -302,8 +219,8 @@ Crate:
         - "mending:1"
       Weight: 3
       Commands:
-        - 'give %player% minecraft:mace[item_model="framed:gravebell_mace",custom_name={text:"Gravebell Mace",color:"light_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"The bell tolls once per victim",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={density:5,breach:4,wind_burst:3,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-    "10":
+        - 'give %player% minecraft:mace[item_model="framed:gravebell_mace",custom_name={text:"Gravebell Mace",color:"light_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"The bell tolls once per victim",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={density:5,breach:4,wind_burst:3,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
+    "6":
       DisplayName: "<bold><dark_purple>Dreaded Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -312,7 +229,7 @@ Crate:
           Id: "dreaded_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4% chance"
+        - "<white>Common <reset><gray>- 8.7% chance"
         - "<dark_gray><italic>It hums with something that should not wake"
         - "<gray>Ability: <white>Void Rot"
         - "<gray>Wither III"
@@ -323,126 +240,4 @@ Crate:
         - "mending:1"
       Weight: 3
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:dreaded_blade",custom_name={text:"Dreaded Blade",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"It hums with something that should not wake",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-    "11":
-      DisplayName: "<bold><dark_purple>Nightfall Bow"
-      DisplayItem: "bow"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "nightfall_bow"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4% chance"
-        - "<dark_gray><italic>Its arrows leave no shadow"
-        - "<gray>Withered Arrows II"
-        - "<gray>Darkness Arrows I"
-      DisplayEnchantments:
-        - "power:5"
-        - "punch:2"
-        - "flame:1"
-        - "infinity:1"
-        - "unbreaking:3"
-      Weight: 3
-      Commands:
-        - 'give %player% minecraft:bow[item_model="framed:nightfall_bow",custom_name={text:"Nightfall Bow",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Its arrows leave no shadow",color:"dark_gray",italic:true}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:withered_arrows":2,"excellentenchants:darkness_arrows":1}] 1'
-    "12":
-      DisplayName: "<bold><dark_purple>Voidpiercer"
-      DisplayItem: "netherite_spear"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "voidpiercer_spear"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4% chance"
-        - "<dark_gray><italic>It pierces the space between worlds"
-        - "<gray>Ability: <white>Void Rot"
-        - "<gray>Wither III"
-        - "<gray>Blindness II"
-      DisplayEnchantments:
-        - "sharpness:5"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 3
-      Commands:
-        - 'give %player% minecraft:netherite_spear[item_model="framed:voidpiercer_spear",custom_name={text:"Voidpiercer",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"It pierces the space between worlds",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:5,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-    "13":
-      DisplayName: "<bold><dark_purple>Grimhew"
-      DisplayItem: "netherite_axe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "grimhew_axe"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.4% chance"
-        - "<dark_gray><italic>Hews tree and bone alike"
-        - "<gray>Ability: <white>Void Rot"
-        - "<gray>Treefeller I"
-        - "<gray>Wither III"
-        - "<gray>Blindness II"
-      DisplayEnchantments:
-        - "sharpness:5"
-        - "efficiency:5"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 4
-      Commands:
-        - 'give %player% minecraft:netherite_axe[item_model="framed:grimhew_axe",custom_name={text:"Grimhew",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Hews tree and bone alike",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:5,efficiency:5,unbreaking:3,mending:1,"excellentenchants:treefeller":1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
-    "14":
-      DisplayName: "<bold><dark_purple>Gravedigger"
-      DisplayItem: "netherite_pickaxe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "gravedigger_pickaxe"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.4% chance"
-        - "<dark_gray><italic>Digs graves for ore and foe"
-        - "<gray>Veinminer II"
-        - "<gray>Smelter I"
-      DisplayEnchantments:
-        - "efficiency:5"
-        - "fortune:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 4
-      Commands:
-        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:gravedigger_pickaxe",custom_name={text:"Gravedigger",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Digs graves for ore and foe",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":2,"excellentenchants:smelter":1}] 1'
-    "15":
-      DisplayName: "<bold><dark_purple>Void Reaver Shovel"
-      DisplayItem: "netherite_shovel"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "void_reaver_shovel"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
-      DisplayEnchantments:
-        - "efficiency:5"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:netherite_shovel[item_model="framed:void_reaver_shovel",custom_name={text:"Void Reaver Shovel",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3,mending:1}] 1'
-    "16":
-      DisplayName: "<bold><dark_purple>Void Reaver Rod"
-      DisplayItem: "fishing_rod"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "void_reaver_rod"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.7% chance"
-      DisplayEnchantments:
-        - "luck_of_the_sea:3"
-        - "lure:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:fishing_rod[item_model="framed:void_reaver_rod",custom_name={text:"Void Reaver Rod",color:"dark_purple",bold:true,italic:false},custom_data={fwp:"void"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={luck_of_the_sea:3,lure:3,unbreaking:3,mending:1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:dreaded_blade",custom_name={text:"Dreaded Blade",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"It hums with something that should not wake",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'

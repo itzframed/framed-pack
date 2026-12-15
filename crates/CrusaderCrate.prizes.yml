@@ -24,7 +24,7 @@
         - "fire_aspect:2"
         - "sweeping_edge:3"
         - "knockback:2"
-      Weight: 0.74747
+      Weight: 0.46465
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_true_excalibur",custom_name={text:"Excalibur, Oath of the First King",color:"gold",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Drawn only by the worthy",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Excalibur, Oath of the First King","color":"gold","bold":true},{"text":" from the Crusader Crate! (1%)","color":"gray"}]'
@@ -38,7 +38,7 @@
           Id: "oathsworn_templar_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 15.1% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -59,7 +59,7 @@
           Id: "oathsworn_templar_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 15.1% chance"
         - "<gray>Dragon Heart II"
         - "<gray>Regrowth II"
         - "<gray>Fire Shield I"
@@ -80,7 +80,7 @@
           Id: "oathsworn_templar_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 15.1% chance"
         - "<gray>Hardened II"
         - "<gray>Darkness Cloak I"
       DisplayEnchantments:
@@ -100,7 +100,7 @@
           Id: "oathsworn_templar_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 9.4% chance"
+        - "<white>Common <reset><gray>- 15.1% chance"
         - "<gray>Speed II"
         - "<gray>Rebound I"
       DisplayEnchantments:
@@ -121,7 +121,7 @@
           Id: "crusader_greatsword"
       DisplayAmount: 1
       DisplayLore:
-        - "<gold><bold>✦ Legendary</bold> <reset><gray>- 13.4% chance"
+        - "<white>Common <reset><gray>- 21.5% chance"
         - "<dark_gray><italic>Sworn to the last crusade"
         - "<gray>Ability: <white>Radiant Smite"
         - "<gray>Double Strike II"
@@ -138,52 +138,8 @@
         - "knockback:2"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"✦ Legendary",color:"gold",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
     "6":
-      DisplayName: "<bold><white>Crusader's Excavator"
-      DisplayItem: "netherite_pickaxe"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "crusader_pickaxe"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<gold><bold>✦ Legendary</bold> <reset><gray>- 13.4% chance"
-        - "<dark_gray><italic>Even stone bows to the oath"
-        - "<gray>Veinminer III"
-        - "<gray>Smelter I"
-        - "<gray>Telekinesis I"
-      DisplayEnchantments:
-        - "efficiency:5"
-        - "fortune:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 10
-      Commands:
-        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:crusader_pickaxe",custom_name={text:"Crusader''s Excavator",color:"white",bold:true,italic:false},custom_data={fwp:"crusader"},lore=[{text:"✦ Legendary",color:"gold",bold:true,italic:false},{text:"Even stone bows to the oath",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1,"excellentenchants:veinminer":3,"excellentenchants:smelter":1,"excellentenchants:telekinesis":1},unbreakable={}] 1'
-    "7":
-      DisplayName: "<bold><white>Oathbow of the Crusade"
-      DisplayItem: "bow"
-      Settings:
-        Model:
-          Namespace: "framed"
-          Id: "crusader_bow"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<gold><bold>✦ Legendary</bold> <reset><gray>- 13.4% chance"
-        - "<dark_gray><italic>Every arrow a vow kept"
-        - "<gray>Electrified Arrows II"
-        - "<gray>Sniper II"
-      DisplayEnchantments:
-        - "power:5"
-        - "punch:2"
-        - "flame:1"
-        - "infinity:1"
-        - "unbreaking:3"
-      Weight: 10
-      Commands:
-        - 'give %player% minecraft:bow[item_model="framed:crusader_bow",custom_name={text:"Oathbow of the Crusade",color:"white",bold:true,italic:false},custom_data={fwp:"crusader"},lore=[{text:"✦ Legendary",color:"gold",bold:true,italic:false},{text:"Every arrow a vow kept",color:"dark_gray",italic:true}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3,"excellentenchants:electrified_arrows":2,"excellentenchants:sniper":2},unbreakable={}] 1'
-    "8":
       DisplayName: "<bold><white>Crusader's Battleaxe"
       DisplayItem: "netherite_axe"
       Settings:
@@ -192,8 +148,11 @@
           Id: "fw_iron_battle_axe"
       DisplayAmount: 1
       DisplayLore:
-        - "<gold><bold>✦ Legendary</bold> <reset><gray>- 10.7% chance"
+        - "<white>Common <reset><gray>- 17.2% chance"
         - "<dark_gray><italic>For the heretics and the hardwood"
+        - "<gray>Ability: <white>Radiant Smite"
+        - "<gray>Double Strike II"
+        - "<gray>Cure I"
       DisplayEnchantments:
         - "sharpness:6"
         - "efficiency:5"
@@ -201,19 +160,4 @@
         - "mending:1"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwp:"crusader"},lore=[{text:"✦ Legendary",color:"gold",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1},unbreakable={}] 1'
-    "9":
-      DisplayName: "<bold><white>Pilgrim's Rod"
-      DisplayItem: "fishing_rod"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<gold><bold>✦ Legendary</bold> <reset><gray>- 10.7% chance"
-        - "<dark_gray><italic>Placeholder model until a rod pack is added"
-      DisplayEnchantments:
-        - "luck_of_the_sea:5"
-        - "lure:3"
-        - "unbreaking:3"
-        - "mending:1"
-      Weight: 8
-      Commands:
-        - 'give %player% minecraft:fishing_rod[custom_name={text:"Pilgrim''s Rod",color:"white",bold:true,italic:false},custom_data={fwp:"crusader"},lore=[{text:"✦ Legendary",color:"gold",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:5,lure:3,unbreaking:3,mending:1},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
