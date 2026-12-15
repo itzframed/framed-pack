@@ -99,7 +99,7 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:7"
+        - "sharpness:10"
         - "smite:5"
         - "bane_of_arthropods:5"
         - "unbreaking:3"
@@ -110,7 +110,7 @@ Crate:
         - "knockback:2"
       Weight: 0.46465
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_sunbreak",custom_name={text:"Sunbreak, Wrath of the Seraphim",color:"yellow",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Where it falls, the dawn follows",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_sunbreak",custom_name={text:"Sunbreak, Wrath of the Seraphim",color:"yellow",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Where it falls, the dawn follows",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Sunbreak, Wrath of the Seraphim","color":"yellow","bold":true},{"text":" from the Angel Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
@@ -211,7 +211,7 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:7"
+        - "sharpness:6"
         - "smite:5"
         - "bane_of_arthropods:5"
         - "unbreaking:3"
@@ -222,7 +222,7 @@ Crate:
         - "knockback:2"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_divine_justice",custom_name={text:"Divine Justice",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Judgement given steel",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_divine_justice",custom_name={text:"Divine Justice",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Judgement given steel",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
     "6":
       DisplayName: "<bold><aqua>Heavenly Partisan"
       DisplayItem: "netherite_spear"

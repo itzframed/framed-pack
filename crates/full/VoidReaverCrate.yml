@@ -100,7 +100,7 @@ Crate:
         - "<gray>Wither III"
         - "<gray>Blindness II"
       DisplayEnchantments:
-        - "sharpness:7"
+        - "sharpness:10"
         - "smite:5"
         - "bane_of_arthropods:5"
         - "unbreaking:3"
@@ -111,7 +111,7 @@ Crate:
         - "knockback:2"
       Weight: 0.34343
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Soulrender, Reaper of the Hollow Void","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
