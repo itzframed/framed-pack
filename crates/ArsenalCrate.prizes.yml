@@ -24,13 +24,13 @@
         - "fire_aspect:2"
         - "sweeping_edge:3"
         - "knockback:2"
-      Weight: 1.33333
+      Weight: 1.85859
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_pheonix_grace",custom_name={text:"Phoenix Grace, Ember of Rebirth",color:"gold",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"It burned, it fell, it rose again",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Phoenix Grace, Ember of Rebirth","color":"gold","bold":true},{"text":" from the Arsenal Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
-      DisplayName: "<bold><gold>Emberforged Set"
+      DisplayName: "<bold><gold>Emberforged Helm"
       DisplayItem: "netherite_helmet"
       Settings:
         Model:
@@ -38,11 +38,7 @@
           Id: "juggernaut_ember_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
-        - "<gray>Full set: <white>Emberforged Helm"
-        - "<gray>Full set: <white>Emberforged Cuirass"
-        - "<gray>Full set: <white>Emberforged Legplates"
-        - "<gray>Full set: <white>Emberforged Sabatons"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -54,11 +50,70 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_helmet[item_model="framed:juggernaut_ember_helmet",equippable={slot:"head",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Helm",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:juggernaut_ember_chestplate",equippable={slot:"chest",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Cuirass",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:juggernaut_ember_leggings",equippable={slot:"legs",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Legplates",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
-        - 'give %player% minecraft:netherite_boots[item_model="framed:juggernaut_ember_boots",equippable={slot:"feet",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Sabatons",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "2":
-      DisplayName: "<bold><dark_red>Sanguine Set"
+      DisplayName: "<bold><gold>Emberforged Cuirass"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
+        - "<gray>Dragon Heart II"
+        - "<gray>Regrowth II"
+        - "<gray>Fire Shield I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "thorns:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:juggernaut_ember_chestplate",equippable={slot:"chest",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Cuirass",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "3":
+      DisplayName: "<bold><gold>Emberforged Legplates"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
+        - "<gray>Hardened II"
+        - "<gray>Darkness Cloak I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "swift_sneak:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:juggernaut_ember_leggings",equippable={slot:"legs",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Legplates",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "4":
+      DisplayName: "<bold><gold>Emberforged Sabatons"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "juggernaut_ember_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
+        - "<gray>Speed II"
+        - "<gray>Rebound I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "feather_falling:4"
+        - "depth_strider:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_boots[item_model="framed:juggernaut_ember_boots",equippable={slot:"feet",asset_id:"framed:juggernaut_ember"},custom_name={text:"Emberforged Sabatons",color:"gold",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+    "5":
+      DisplayName: "<bold><dark_red>Sanguine Warhelm"
       DisplayItem: "netherite_helmet"
       Settings:
         Model:
@@ -66,11 +121,7 @@
           Id: "sanguine_classic_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
-        - "<gray>Full set: <white>Sanguine Warhelm"
-        - "<gray>Full set: <white>Sanguine Cuirass"
-        - "<gray>Full set: <white>Sanguine Legguards"
-        - "<gray>Full set: <white>Sanguine Boots"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
         - "<gray>Night Vision I"
         - "<gray>Saturation II"
       DisplayEnchantments:
@@ -82,10 +133,69 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_helmet[item_model="framed:sanguine_classic_helmet",equippable={slot:"head",asset_id:"framed:sanguine_classic"},custom_name={text:"Sanguine Warhelm",color:"dark_red",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+    "6":
+      DisplayName: "<bold><dark_red>Sanguine Cuirass"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "sanguine_classic_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+        - "<gray>Dragon Heart II"
+        - "<gray>Regrowth II"
+        - "<gray>Fire Shield I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "thorns:3"
+      Weight: 5
+      Commands:
         - 'give %player% minecraft:netherite_chestplate[item_model="framed:sanguine_classic_chestplate",equippable={slot:"chest",asset_id:"framed:sanguine_classic"},custom_name={text:"Sanguine Cuirass",color:"dark_red",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "7":
+      DisplayName: "<bold><dark_red>Sanguine Legguards"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "sanguine_classic_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+        - "<gray>Hardened II"
+        - "<gray>Darkness Cloak I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "swift_sneak:3"
+      Weight: 5
+      Commands:
         - 'give %player% minecraft:netherite_leggings[item_model="framed:sanguine_classic_leggings",equippable={slot:"legs",asset_id:"framed:sanguine_classic"},custom_name={text:"Sanguine Legguards",color:"dark_red",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "8":
+      DisplayName: "<bold><dark_red>Sanguine Boots"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "sanguine_classic_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+        - "<gray>Speed II"
+        - "<gray>Rebound I"
+      DisplayEnchantments:
+        - "protection:6"
+        - "unbreaking:4"
+        - "mending:1"
+        - "feather_falling:4"
+        - "depth_strider:3"
+      Weight: 5
+      Commands:
         - 'give %player% minecraft:netherite_boots[item_model="framed:sanguine_classic_boots",equippable={slot:"feet",asset_id:"framed:sanguine_classic"},custom_name={text:"Sanguine Boots",color:"dark_red",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:6,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
-    "3":
+    "9":
       DisplayName: "<bold><gold>Flamberge"
       DisplayItem: "netherite_sword"
       Settings:
@@ -94,7 +204,7 @@
           Id: "fw_flamberge"
       DisplayAmount: 1
       DisplayLore:
-        - "<white>Common <reset><gray>- 6% chance"
+        - "<white>Common <reset><gray>- 4.3% chance"
         - "<dark_gray><italic>A flame-shaped blade that never cools"
         - "<gray>Ability: <white>Ember Strike"
         - "<gray>Rage II"
@@ -109,7 +219,7 @@
       Weight: 8
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_flamberge",custom_name={text:"Flamberge",color:"gold",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"A flame-shaped blade that never cools",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1,fire_aspect:2,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
-    "4":
+    "10":
       DisplayName: "<bold><gold>Dragonfang Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -118,7 +228,7 @@
           Id: "fw_dragon_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.3% chance"
+        - "<green>Uncommon <reset><gray>- 3.8% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -129,7 +239,7 @@
       Weight: 7
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_dragon_sword",custom_name={text:"Dragonfang Blade",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1,fire_aspect:2}] 1'
-    "5":
+    "11":
       DisplayName: "<bold><gold>Molten Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -138,7 +248,7 @@
           Id: "bm_molten_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.3% chance"
+        - "<green>Uncommon <reset><gray>- 3.8% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -149,7 +259,7 @@
       Weight: 7
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_molten_blade",custom_name={text:"Molten Blade",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1,fire_aspect:2}] 1'
-    "6":
+    "12":
       DisplayName: "<bold><gold>Molten Greatsword"
       DisplayItem: "netherite_sword"
       Settings:
@@ -158,7 +268,7 @@
           Id: "bm_molten_sword"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -168,7 +278,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_molten_sword",custom_name={text:"Molten Greatsword",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "7":
+    "13":
       DisplayName: "<bold><gold>Brimstone Claymore"
       DisplayItem: "netherite_sword"
       Settings:
@@ -177,7 +287,7 @@
           Id: "bm_brimstone_claymore"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -187,7 +297,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_brimstone_claymore",custom_name={text:"Brimstone Claymore",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "8":
+    "14":
       DisplayName: "<bold><red>Dragonslayer"
       DisplayItem: "netherite_sword"
       Settings:
@@ -196,7 +306,7 @@
           Id: "bm_dragon_slaying_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3% chance"
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
         - "<gray>Ability: <white>Ember Strike"
         - "<gray>Rage II"
         - "<gray>Exhaust II"
@@ -209,7 +319,7 @@
       Weight: 4
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:bm_dragon_slaying_blade",custom_name={text:"Dragonslayer",color:"red",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
-    "9":
+    "15":
       DisplayName: "<bold><red>Calamity Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -218,7 +328,7 @@
           Id: "fw_calamity_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -228,7 +338,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_calamity_blade",custom_name={text:"Calamity Blade",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "10":
+    "16":
       DisplayName: "<bold><red>Berserker's Cleaver"
       DisplayItem: "netherite_sword"
       Settings:
@@ -237,7 +347,7 @@
           Id: "fw_berserkers_cleaver"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -247,7 +357,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_berserkers_cleaver",custom_name={text:"Berserker''s Cleaver",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "11":
+    "17":
       DisplayName: "<bold><red>Berserker's Greataxe"
       DisplayItem: "netherite_axe"
       Settings:
@@ -256,7 +366,7 @@
           Id: "fw_berserkers_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "efficiency:5"
@@ -265,7 +375,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_axe[item_model="framed:fw_berserkers_greataxe",custom_name={text:"Berserker''s Greataxe",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1}] 1'
-    "12":
+    "18":
       DisplayName: "<bold><gold>Gilded Phoenix Greataxe"
       DisplayItem: "netherite_axe"
       Settings:
@@ -274,7 +384,7 @@
           Id: "fw_gilded_phoenix_greataxe"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3% chance"
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
         - "<dark_gray><italic>Reborn at every swing"
         - "<gray>Ability: <white>Ember Strike"
         - "<gray>Rage II"
@@ -287,7 +397,7 @@
       Weight: 4
       Commands:
         - 'give %player% minecraft:netherite_axe[item_model="framed:fw_gilded_phoenix_greataxe",custom_name={text:"Gilded Phoenix Greataxe",color:"gold",bold:true,italic:false},custom_data={fwa:"fire",fwp:"fire"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Reborn at every swing",color:"dark_gray",italic:true},{text:"Ability: Ember Strike",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1,"excellentenchants:rage":2,"excellentenchants:exhaust":2}] 1'
-    "13":
+    "19":
       DisplayName: "<bold><red>Crimson Lance"
       DisplayItem: "netherite_spear"
       Settings:
@@ -296,7 +406,7 @@
           Id: "fw_crimson_lance"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "sharpness:5"
         - "unbreaking:3"
@@ -304,7 +414,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_spear[item_model="framed:fw_crimson_lance",custom_name={text:"Crimson Lance",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:5,unbreaking:3,mending:1}] 1'
-    "14":
+    "20":
       DisplayName: "<bold><red>Crimson Cleaver"
       DisplayItem: "netherite_sword"
       Settings:
@@ -313,7 +423,7 @@
           Id: "fw_crimson_cleaver"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -323,7 +433,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_crimson_cleaver",custom_name={text:"Crimson Cleaver",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "15":
+    "21":
       DisplayName: "<bold><red>Demon-Blood Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -332,7 +442,7 @@
           Id: "fw_demons_blood_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -342,7 +452,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_demons_blood_blade",custom_name={text:"Demon-Blood Blade",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "16":
+    "22":
       DisplayName: "<bold><red>Demon-Blood Pick"
       DisplayItem: "netherite_pickaxe"
       Settings:
@@ -351,7 +461,7 @@
           Id: "fw_demons_blood_pick"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
         - "<dark_gray><italic>Still warm from the forge"
       DisplayEnchantments:
         - "efficiency:5"
@@ -361,7 +471,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_pickaxe[item_model="framed:fw_demons_blood_pick",custom_name={text:"Demon-Blood Pick",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Still warm from the forge",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
-    "17":
+    "23":
       DisplayName: "<bold><red>Demon-Blood Shovel"
       DisplayItem: "netherite_shovel"
       Settings:
@@ -370,7 +480,7 @@
           Id: "fw_demons_blood_shovel"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "efficiency:5"
         - "unbreaking:3"
@@ -378,7 +488,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_shovel[item_model="framed:fw_demons_blood_shovel",custom_name={text:"Demon-Blood Shovel",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3,mending:1}] 1'
-    "18":
+    "24":
       DisplayName: "<bold><gold>Talonbrand"
       DisplayItem: "netherite_sword"
       Settings:
@@ -387,7 +497,7 @@
           Id: "fw_talonbrand"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -397,7 +507,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_talonbrand",custom_name={text:"Talonbrand",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "19":
+    "25":
       DisplayName: "<bold><gold>Talon Pick"
       DisplayItem: "netherite_pickaxe"
       Settings:
@@ -406,7 +516,7 @@
           Id: "fw_talonpick"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.5% chance"
+        - "<green>Uncommon <reset><gray>- 3.2% chance"
       DisplayEnchantments:
         - "efficiency:5"
         - "fortune:3"
@@ -415,7 +525,7 @@
       Weight: 6
       Commands:
         - 'give %player% minecraft:netherite_pickaxe[item_model="framed:fw_talonpick",custom_name={text:"Talon Pick",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
-    "20":
+    "26":
       DisplayName: "<bold><gold>Talon Shovel"
       DisplayItem: "netherite_shovel"
       Settings:
@@ -424,7 +534,7 @@
           Id: "fw_talonshovel"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "efficiency:5"
         - "unbreaking:3"
@@ -432,7 +542,7 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_shovel[item_model="framed:fw_talonshovel",custom_name={text:"Talon Shovel",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3,mending:1}] 1'
-    "21":
+    "27":
       DisplayName: "<bold><gold>Hearthflame Hammer"
       DisplayItem: "mace"
       Settings:
@@ -441,7 +551,7 @@
           Id: "bm_hearthflame"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3% chance"
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
       DisplayEnchantments:
         - "density:5"
         - "breach:4"
@@ -451,7 +561,7 @@
       Weight: 4
       Commands:
         - 'give %player% minecraft:mace[item_model="framed:bm_hearthflame",custom_name={text:"Hearthflame Hammer",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false}],enchantments={density:5,breach:4,wind_burst:3,unbreaking:3,mending:1}] 1'
-    "22":
+    "28":
       DisplayName: "<bold><red>Vengeance Blade"
       DisplayItem: "netherite_sword"
       Settings:
@@ -460,7 +570,7 @@
           Id: "fw_vengeance_blade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "sharpness:6"
         - "looting:3"
@@ -470,12 +580,12 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_vengeance_blade",custom_name={text:"Vengeance Blade",color:"red",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
-    "23":
+    "29":
       DisplayName: "<bold><gold>Emberstring Bow"
       DisplayItem: "bow"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
       DisplayEnchantments:
         - "power:5"
         - "punch:2"
@@ -485,12 +595,12 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:bow[custom_name={text:"Emberstring Bow",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3}] 1'
-    "24":
+    "30":
       DisplayName: "<bold><gold>Forgeborn Rod"
       DisplayItem: "fishing_rod"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 3.8% chance"
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
         - "<dark_gray><italic>Placeholder model until a rod pack is added"
       DisplayEnchantments:
         - "luck_of_the_sea:4"
@@ -500,3 +610,79 @@
       Weight: 5
       Commands:
         - 'give %player% minecraft:fishing_rod[custom_name={text:"Forgeborn Rod",color:"gold",bold:true,italic:false},custom_data={fwp:"fire"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:4,lure:3,unbreaking:3,mending:1}] 1'
+    "31":
+      DisplayName: "<bold><red>Blood Edge"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_blood_edge"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_blood_edge",custom_name={text:"Blood Edge",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "32":
+      DisplayName: "<bold><red>Bloody Death"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_bloody_death"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_bloody_death",custom_name={text:"Bloody Death",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "33":
+      DisplayName: "<bold><red>Rivers of Blood"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_rivers_of_blood"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.2% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_rivers_of_blood",custom_name={text:"Rivers of Blood",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "34":
+      DisplayName: "<bold><red>Ravenous Blade"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_ravenous_blade"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.7% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_ravenous_blade",custom_name={text:"Ravenous Blade",color:"red",bold:true,italic:false},custom_data={fwp:"blood"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'

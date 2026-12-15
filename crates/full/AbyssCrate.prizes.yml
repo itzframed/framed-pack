@@ -1,0 +1,583 @@
+  Prizes:
+    "80":
+      DisplayName: "<bold><aqua>Leviathan Fang"
+      DisplayItem: "trident"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 1% chance"
+        - "<dark_gray><italic>Pulled from something that was still alive"
+        - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Impaling VII · Loyalty III · maxed · unbreakable"
+        - "<gray>Thunder III"
+      DisplayEnchantments:
+        - "impaling:7"
+        - "loyalty:3"
+        - "channeling:1"
+        - "unbreaking:3"
+        - "mending:1"
+        - "looting:3"
+      Weight: 1.94949
+      Commands:
+        - 'give %player% minecraft:trident[custom_name={text:"Leviathan Fang",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Pulled from something that was still alive",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={impaling:7,loyalty:3,channeling:1,unbreaking:3,mending:1,looting:3,"excellentenchants:thunder":3},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Leviathan Fang","color":"aqua","bold":true},{"text":" from the Abyss Crate! (1%)","color":"gray"}]'
+        - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
+    "1":
+      DisplayName: "<bold><light_purple>Coralbloom Crown"
+      DisplayItem: "netherite_helmet"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_rose_helmet"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+        - "<gray>Night Vision I"
+        - "<gray>Saturation II"
+      DisplayEnchantments:
+        - "protection:3"
+        - "unbreaking:3"
+        - "mending:1"
+        - "respiration:3"
+        - "aqua_affinity:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_rose_helmet",equippable={slot:"head",asset_id:"framed:heavenly_rose"},custom_name={text:"Coralbloom Crown",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+    "2":
+      DisplayName: "<bold><light_purple>Coralbloom Breastplate"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_rose_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+        - "<gray>Dragon Heart II"
+        - "<gray>Regrowth II"
+        - "<gray>Fire Shield I"
+      DisplayEnchantments:
+        - "protection:3"
+        - "unbreaking:3"
+        - "mending:1"
+        - "thorns:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_rose_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly_rose"},custom_name={text:"Coralbloom Breastplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "3":
+      DisplayName: "<bold><light_purple>Coralbloom Greaves"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_rose_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+        - "<gray>Hardened II"
+        - "<gray>Darkness Cloak I"
+      DisplayEnchantments:
+        - "protection:3"
+        - "unbreaking:3"
+        - "mending:1"
+        - "swift_sneak:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_rose_leggings",equippable={slot:"legs",asset_id:"framed:heavenly_rose"},custom_name={text:"Coralbloom Greaves",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "4":
+      DisplayName: "<bold><light_purple>Coralbloom Sabatons"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "heavenly_rose_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+        - "<gray>Speed II"
+        - "<gray>Rebound I"
+      DisplayEnchantments:
+        - "protection:3"
+        - "unbreaking:3"
+        - "mending:1"
+        - "feather_falling:4"
+        - "depth_strider:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_rose_boots",equippable={slot:"feet",asset_id:"framed:heavenly_rose"},custom_name={text:"Coralbloom Sabatons",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+    "5":
+      DisplayName: "<bold><aqua>Azure Greatsword"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_greatsword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 4.1% chance"
+        - "<dark_gray><italic>Tide-forged and sea-cold"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "6":
+      DisplayName: "<bold><aqua>Azure Greataxe"
+      DisplayItem: "netherite_axe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_greataxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "efficiency:5"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1}] 1'
+    "7":
+      DisplayName: "<bold><aqua>Azure Pickaxe"
+      DisplayItem: "netherite_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 4.1% chance"
+        - "<dark_gray><italic>Chips coral and bedrock alike"
+      DisplayEnchantments:
+        - "efficiency:5"
+        - "fortune:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:fw_azure_pickaxe",custom_name={text:"Azure Pickaxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Chips coral and bedrock alike",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
+    "8":
+      DisplayName: "<bold><aqua>Azure Shovel"
+      DisplayItem: "netherite_shovel"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_shovel"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_shovel[item_model="framed:fw_azure_shovel",custom_name={text:"Azure Shovel",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3,mending:1}] 1'
+    "9":
+      DisplayName: "<bold><aqua>Azure Sabre"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_sabre"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_azure_sabre",custom_name={text:"Azure Sabre",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "10":
+      DisplayName: "<bold><aqua>Azure Scythe"
+      DisplayItem: "netherite_hoe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_scythe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+        - "fortune:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_hoe[item_model="framed:fw_azure_scythe",custom_name={text:"Azure Scythe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
+    "11":
+      DisplayName: "<bold><aqua>Azure Dagger"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_azure_dagger"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 4.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_azure_dagger",custom_name={text:"Azure Dagger",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "12":
+      DisplayName: "<bold><aqua>Aquatic Sacred Blade"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_aquatic_sacred_blade"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_aquatic_sacred_blade",custom_name={text:"Aquatic Sacred Blade",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "13":
+      DisplayName: "<bold><aqua>Ocean's Rage"
+      DisplayItem: "netherite_spear"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_ocean_s_rage"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<aqua>Rare <reset><gray>- 2.1% chance"
+      DisplayEnchantments:
+        - "sharpness:5"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 4
+      Commands:
+        - 'give %player% minecraft:netherite_spear[item_model="framed:bm_ocean_s_rage",custom_name={text:"Ocean''s Rage",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Rare",color:"aqua",bold:true,italic:false}],enchantments={sharpness:5,unbreaking:3,mending:1}] 1'
+    "14":
+      DisplayName: "<bold><aqua>Tidestealer"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_soul_stealer"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soul_stealer",custom_name={text:"Tidestealer",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "15":
+      DisplayName: "<bold><aqua>Tidecaller Bow"
+      DisplayItem: "bow"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "power:5"
+        - "punch:2"
+        - "flame:1"
+        - "infinity:1"
+        - "unbreaking:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:bow[custom_name={text:"Tidecaller Bow",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={power:5,punch:2,flame:1,infinity:1,unbreaking:3}] 1'
+    "16":
+      DisplayName: "<bold><aqua>Abyssal Rod"
+      DisplayItem: "fishing_rod"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+        - "<dark_gray><italic>Placeholder model until a rod pack is added"
+      DisplayEnchantments:
+        - "luck_of_the_sea:5"
+        - "lure:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:fishing_rod[custom_name={text:"Abyssal Rod",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:5,lure:3,unbreaking:3,mending:1}] 1'
+    "17":
+      DisplayName: "<bold><aqua>Coral Sabre"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_floral_sabre"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_floral_sabre",custom_name={text:"Coral Sabre",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "18":
+      DisplayName: "<bold><aqua>Coral Longsword"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_floral_longsword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_floral_longsword",custom_name={text:"Coral Longsword",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "19":
+      DisplayName: "<bold><aqua>Tidal Sabre"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_sabre"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<white>Common <reset><gray>- 4.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_sabre",custom_name={text:"Tidal Sabre",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "20":
+      DisplayName: "<bold><aqua>Seafoam Katana"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_katana"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_katana",custom_name={text:"Seafoam Katana",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "21":
+      DisplayName: "<bold><aqua>Pearl Wakizashi"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_wakizashi"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_wakizashi",custom_name={text:"Pearl Wakizashi",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "22":
+      DisplayName: "<bold><aqua>Masamune"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_masamune"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 2.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 5
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_masamune",custom_name={text:"Masamune",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "23":
+      DisplayName: "<bold><aqua>Kelp Blade"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_nature_sword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nature_sword",custom_name={text:"Kelp Blade",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "24":
+      DisplayName: "<bold><aqua>Kelpforged Greataxe"
+      DisplayItem: "netherite_axe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_viridian_greataxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "efficiency:5"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_viridian_greataxe",custom_name={text:"Kelpforged Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1}] 1'
+    "25":
+      DisplayName: "<bold><aqua>Kelpforged Pickaxe"
+      DisplayItem: "netherite_pickaxe"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_viridian_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.6% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+        - "fortune:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_pickaxe[item_model="framed:fw_viridian_pickaxe",custom_name={text:"Kelpforged Pickaxe",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,mending:1}] 1'
+    "26":
+      DisplayName: "<bold><aqua>Kelpforged Shovel"
+      DisplayItem: "netherite_shovel"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "fw_viridian_shovel"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "efficiency:5"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_shovel[item_model="framed:fw_viridian_shovel",custom_name={text:"Kelpforged Shovel",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3,mending:1}] 1'
+    "27":
+      DisplayName: "<bold><aqua>Bramblethorn"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_bramblethorn"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_bramblethorn",custom_name={text:"Bramblethorn",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "28":
+      DisplayName: "<bold><aqua>Wickpiercer"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_wickpiercer"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_wickpiercer",custom_name={text:"Wickpiercer",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "29":
+      DisplayName: "<bold><aqua>Hornet's Needle"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_hornet_s_needle"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_hornet_s_needle",custom_name={text:"Hornet''s Needle",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
+    "30":
+      DisplayName: "<bold><aqua>Acidic Cleaver"
+      DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_acidic_cleaver"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 3.1% chance"
+      DisplayEnchantments:
+        - "sharpness:6"
+        - "looting:3"
+        - "sweeping_edge:3"
+        - "unbreaking:3"
+        - "mending:1"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_acidic_cleaver",custom_name={text:"Acidic Cleaver",color:"aqua",bold:true,italic:false},custom_data={fwp:"water"},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={sharpness:6,looting:3,sweeping_edge:3,unbreaking:3,mending:1}] 1'
