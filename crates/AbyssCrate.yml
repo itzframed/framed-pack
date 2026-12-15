@@ -1,0 +1,238 @@
+Crate:
+  CrateType: CSGO
+  StartingKeys: 0
+  RequiredKeys: 1
+  Max-Mass-Open: 36
+  InGUI: true
+  Slot: 40
+  OpeningBroadCast: true
+  BroadCast: "%prefix%<bold><#3fa7ff>%player%</bold><reset> <gray>is opening an <bold><#3fa7ff>Abyss Crate."
+  opening-command:
+    toggle: false
+    commands:
+      - "put your command here."
+  sound:
+    cycle-sound:
+      toggle: true
+      value: "block.amethyst_block.chime"
+      volume: 0.6
+      pitch: 1.4
+    click-sound:
+      toggle: true
+      value: "ui.button.click"
+      volume: 1.0
+      pitch: 1.0
+    stop-sound:
+      toggle: true
+      value: "ui.toast.challenge_complete"
+      volume: 1.0
+      pitch: 1.0
+  Prize-Message:
+    - "<gray>You have won <#3fa7ff>%reward% <gray>from <#3fa7ff>%crate%."
+  Prize-Commands: []
+  Settings:
+    Tracking-Crate-Opening: true
+    Knock-Back: true
+    Disabled-Worlds: []
+    Requirements:
+      Key:
+        Sound:
+          Toggle: true
+          Name: "entity.villager.no"
+    Broadcast:
+      Toggle: false
+      Messages:
+        - "<#3fa7ff>%player% won <white>%reward%<#3fa7ff> from the Abyss Crate!"
+      Permission: ""
+  Item: "prismarine"
+  Model:
+    Namespace: "framed"
+    Id: "crate_abyss"
+  Custom-Model-Data: -1
+  Glowing: "add_glow"
+  Name: "<bold><#3fa7ff>Abyss Crate</bold>"
+  Lore:
+    - "<gray>Anglerfish armour and treasures of the deep."
+    - "<gray>You have <gold>%keys% keys<gray>."
+    - "<gray>(<yellow>!<gray>) Right click to view rewards."
+  Preview:
+    Name: "<#3fa7ff>Abyss Crate Preview"
+    Toggle: true
+    Rows: 6
+    Glass:
+      Toggle: true
+      Name: " "
+      Item: "cyan_stained_glass_pane"
+  PhysicalKey:
+    Name: "<bold><#3fa7ff>Abyss Key</bold>"
+    Lore:
+      - "<gray>A pearl from the deep opens the Abyss Crate."
+    Item: "heart_of_the_sea"
+    Model:
+      Namespace: "framed"
+      Id: "key_abyss"
+    Glowing: "add_glow"
+  Hologram:
+    Toggle: true
+    Height: 1.5
+    Range: 8
+    Update-Interval: -1
+    Color: "transparent"
+    TextShadow: false
+    Message:
+      - "<bold><#3fa7ff>Abyss Crate</bold>"
+      - "<gray>Anglerfish set · Leviathan Fang 1%"
+  Prizes:
+    "80":
+      DisplayName: "<bold><aqua>Leviathan Fang"
+      DisplayItem: "trident"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<gold><bold>✦ MYTHIC ✦</bold> <reset><gray>- 1% chance"
+        - "<dark_gray><italic>Pulled from something that was still hungry"
+        - "<gray>Impaling VII · Loyalty III · maxed · unbreakable"
+      DisplayEnchantments:
+        - "impaling:7"
+      Weight: 0.94949
+      Commands:
+        - 'give %player% minecraft:trident[custom_name={text:"Leviathan Fang",color:"aqua",bold:true,italic:false},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Pulled from something that was still hungry",color:"dark_gray",italic:true}],enchantments={impaling:7,loyalty:3,channeling:1,unbreaking:3,mending:1,looting:3},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Leviathan Fang","color":"aqua","bold":true},{"text":" from the Abyss Crate! (1%)","color":"gray"}]'
+        - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
+    "1":
+      DisplayName: "<bold><aqua>Anglerfish Helmet"
+      DisplayItem: "netherite_helmet"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "anglerfish_helmet"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.4% chance"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:anglerfish_helmet",equippable={slot:"head"},custom_name={text:"Anglerfish Helmet",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+    "2":
+      DisplayName: "<bold><aqua>Anglerfish Chestplate"
+      DisplayItem: "netherite_chestplate"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "anglerfish_chestplate"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.4% chance"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:anglerfish_chestplate",equippable={slot:"chest",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Chestplate",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+    "3":
+      DisplayName: "<bold><aqua>Anglerfish Leggings"
+      DisplayItem: "netherite_leggings"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "anglerfish_leggings"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.4% chance"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:anglerfish_leggings",equippable={slot:"legs",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Leggings",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+    "4":
+      DisplayName: "<bold><aqua>Anglerfish Boots"
+      DisplayItem: "netherite_boots"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "anglerfish_boots"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 7.4% chance"
+      DisplayEnchantments:
+        - "protection:3"
+      Weight: 7
+      Commands:
+        - 'give %player% minecraft:netherite_boots[item_model="framed:anglerfish_boots",equippable={slot:"feet",asset_id:"framed:anglerfish"},custom_name={text:"Anglerfish Boots",color:"aqua",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:3,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+    "5":
+      DisplayName: "<white>Diamond Sword"
+      DisplayItem: "diamond_sword"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.3% chance"
+      DisplayEnchantments:
+        - "sharpness:3"
+        - "unbreaking:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:diamond_sword[enchantments={sharpness:3,unbreaking:3}] 1'
+    "6":
+      DisplayName: "<white>Diamond Pickaxe"
+      DisplayItem: "diamond_pickaxe"
+      DisplayAmount: 1
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.3% chance"
+      DisplayEnchantments:
+        - "efficiency:4"
+        - "unbreaking:3"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:diamond_pickaxe[enchantments={efficiency:4,unbreaking:3}] 1'
+    "7":
+      DisplayName: "<white>16x Prismarine Shard"
+      DisplayItem: "prismarine_shard"
+      DisplayAmount: 16
+      DisplayLore:
+        - "<white>Common <reset><gray>- 10.5% chance"
+      Weight: 10
+      Commands:
+        - 'give %player% minecraft:prismarine_shard 16'
+    "8":
+      DisplayName: "<white>8x Sea Lantern"
+      DisplayItem: "sea_lantern"
+      DisplayAmount: 8
+      DisplayLore:
+        - "<white>Common <reset><gray>- 8.4% chance"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:sea_lantern 8'
+    "9":
+      DisplayName: "<white>2x Nautilus Shell"
+      DisplayItem: "nautilus_shell"
+      DisplayAmount: 2
+      DisplayLore:
+        - "<green>Uncommon <reset><gray>- 6.3% chance"
+      Weight: 6
+      Commands:
+        - 'give %player% minecraft:nautilus_shell 2'
+    "10":
+      DisplayName: "<white>4x Diamond"
+      DisplayItem: "diamond"
+      DisplayAmount: 4
+      DisplayLore:
+        - "<white>Common <reset><gray>- 10.5% chance"
+      Weight: 10
+      Commands:
+        - 'give %player% minecraft:diamond 4'
+    "11":
+      DisplayName: "<white>3x Golden Apple"
+      DisplayItem: "golden_apple"
+      DisplayAmount: 3
+      DisplayLore:
+        - "<white>Common <reset><gray>- 8.4% chance"
+      Weight: 8
+      Commands:
+        - 'give %player% minecraft:golden_apple 3'
+    "12":
+      DisplayName: "<white>16x Experience Bottle"
+      DisplayItem: "experience_bottle"
+      DisplayAmount: 16
+      DisplayLore:
+        - "<white>Common <reset><gray>- 12.6% chance"
+      Weight: 12
+      Commands:
+        - 'give %player% minecraft:experience_bottle 16'

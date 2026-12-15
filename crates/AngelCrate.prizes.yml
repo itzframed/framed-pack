@@ -20,12 +20,12 @@
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Sunbreak, Wrath of the Seraphim","color":"yellow","bold":true},{"text":" from the Angel Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
-      DisplayName: "<bold><aqua>Reverent Helmet"
+      DisplayName: "<bold><yellow>Heavenly Mantle Helmet"
       DisplayItem: "netherite_helmet"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "reverent_helmet"
+          Id: "heavenly_helmet"
       DisplayAmount: 1
       DisplayLore:
         - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
@@ -33,15 +33,15 @@
         - "protection:10"
       Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:reverent_helmet",equippable={slot:"head"},custom_name={text:"Reverent Helmet",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Reverent Helmet","color":"aqua","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_helmet",equippable={slot:"head"},custom_name={text:"Heavenly Mantle Helmet",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Helmet","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
     "2":
-      DisplayName: "<bold><aqua>Reverent Chestplate"
+      DisplayName: "<bold><yellow>Heavenly Mantle Chestplate"
       DisplayItem: "netherite_chestplate"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "reverent_chestplate"
+          Id: "heavenly_chestplate"
       DisplayAmount: 1
       DisplayLore:
         - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
@@ -49,15 +49,15 @@
         - "protection:10"
       Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:reverent_chestplate",equippable={slot:"chest",asset_id:"framed:reverent"},custom_name={text:"Reverent Chestplate",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Reverent Chestplate","color":"aqua","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Chestplate",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Chestplate","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
     "3":
-      DisplayName: "<bold><aqua>Reverent Leggings"
+      DisplayName: "<bold><yellow>Heavenly Mantle Leggings"
       DisplayItem: "netherite_leggings"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "reverent_leggings"
+          Id: "heavenly_leggings"
       DisplayAmount: 1
       DisplayLore:
         - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
@@ -65,15 +65,15 @@
         - "protection:10"
       Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:reverent_leggings",equippable={slot:"legs",asset_id:"framed:reverent"},custom_name={text:"Reverent Leggings",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Reverent Leggings","color":"aqua","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_leggings",equippable={slot:"legs",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Leggings",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Leggings","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
     "4":
-      DisplayName: "<bold><aqua>Reverent Boots"
+      DisplayName: "<bold><yellow>Heavenly Mantle Boots"
       DisplayItem: "netherite_boots"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "reverent_boots"
+          Id: "heavenly_boots"
       DisplayAmount: 1
       DisplayLore:
         - "<gold><bold>✦ Mythic</bold> <reset><gray>- 15.8% chance"
@@ -81,8 +81,8 @@
         - "protection:10"
       Weight: 16
       Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:reverent_boots",equippable={slot:"feet",asset_id:"framed:reverent"},custom_name={text:"Reverent Boots",color:"aqua",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Reverent Boots","color":"aqua","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_boots",equippable={slot:"feet",asset_id:"framed:heavenly"},custom_name={text:"Heavenly Mantle Boots",color:"yellow",bold:true,italic:false},lore=[{text:"✦ Mythic",color:"gold",bold:true,italic:false}],enchantments={protection:10,unbreaking:10,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Heavenly Mantle Boots","color":"yellow","bold":true},{"text":" from the Angel Crate! (15.8%)","color":"gray"}]'
     "5":
       DisplayName: "<bold><aqua>Divine Justice"
       DisplayItem: "netherite_sword"

@@ -20,12 +20,12 @@
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Nocturne, Blade of the Moonless Night","color":"dark_purple","bold":true},{"text":" from the Nitro Booster Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
-      DisplayName: "<bold><light_purple>Nitro Helmet"
+      DisplayName: "<bold><light_purple>Rosewing Helmet"
       DisplayItem: "netherite_helmet"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "nitro_helmet"
+          Id: "heavenly_rose_helmet"
       DisplayAmount: 1
       DisplayLore:
         - "<white>Common <reset><gray>- 9.4% chance"
@@ -33,14 +33,14 @@
         - "protection:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:nitro_helmet",equippable={slot:"head"},custom_name={text:"Nitro Helmet",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_rose_helmet",equippable={slot:"head"},custom_name={text:"Rosewing Helmet",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
     "2":
-      DisplayName: "<bold><light_purple>Nitro Chestplate"
+      DisplayName: "<bold><light_purple>Rosewing Chestplate"
       DisplayItem: "netherite_chestplate"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "nitro_chestplate"
+          Id: "heavenly_rose_chestplate"
       DisplayAmount: 1
       DisplayLore:
         - "<white>Common <reset><gray>- 9.4% chance"
@@ -48,14 +48,14 @@
         - "protection:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:nitro_chestplate",equippable={slot:"chest",asset_id:"framed:nitro"},custom_name={text:"Nitro Chestplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_rose_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Chestplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
     "3":
-      DisplayName: "<bold><light_purple>Nitro Leggings"
+      DisplayName: "<bold><light_purple>Rosewing Leggings"
       DisplayItem: "netherite_leggings"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "nitro_leggings"
+          Id: "heavenly_rose_leggings"
       DisplayAmount: 1
       DisplayLore:
         - "<white>Common <reset><gray>- 9.4% chance"
@@ -63,14 +63,14 @@
         - "protection:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:nitro_leggings",equippable={slot:"legs",asset_id:"framed:nitro"},custom_name={text:"Nitro Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_rose_leggings",equippable={slot:"legs",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
     "4":
-      DisplayName: "<bold><light_purple>Nitro Boots"
+      DisplayName: "<bold><light_purple>Rosewing Boots"
       DisplayItem: "netherite_boots"
       Settings:
         Model:
           Namespace: "framed"
-          Id: "nitro_boots"
+          Id: "heavenly_rose_boots"
       DisplayAmount: 1
       DisplayLore:
         - "<white>Common <reset><gray>- 9.4% chance"
@@ -78,7 +78,7 @@
         - "protection:5"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:nitro_boots",equippable={slot:"feet",asset_id:"framed:nitro"},custom_name={text:"Nitro Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_rose_boots",equippable={slot:"feet",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
       DisplayName: "<white>Diamond Sword"
       DisplayItem: "diamond_sword"
