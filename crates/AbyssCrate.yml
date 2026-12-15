@@ -4,7 +4,7 @@ Crate:
   RequiredKeys: 1
   Max-Mass-Open: 36
   InGUI: true
-  Slot: 40
+  Slot: 31
   OpeningBroadCast: true
   BroadCast: "%prefix%<bold><#3fa7ff>%player%</bold><reset> <gray>is opening an <bold><#3fa7ff>Abyss Crate."
   opening-command:
