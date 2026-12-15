@@ -96,10 +96,20 @@ Crate:
         - "<gold><bold>✦ MYTHIC ✦</bold> <reset><gray>- 1% chance"
         - "<dark_gray><italic>Forged when the moon forgot to rise"
         - "<gray>Ability: <white>Void Rot"
-        - "<gray>Sharpness VII · Smite V · maxed · unbreakable"
+        - "<gray>Maxed enchants · unbreakable"
+        - "<gray>Wither III"
+        - "<gray>Blindness II"
       DisplayEnchantments:
         - "sharpness:7"
-      Weight: 1.18182
+        - "smite:5"
+        - "bane_of_arthropods:5"
+        - "unbreaking:3"
+        - "mending:1"
+        - "looting:3"
+        - "fire_aspect:2"
+        - "sweeping_edge:3"
+        - "knockback:2"
+      Weight: 0.59596
       Commands:
         - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nocturne",custom_name={text:"Nocturne, Blade of the Moonless Night",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void"},lore=[{text:"✦ MYTHIC ✦",color:"gold",bold:true,italic:false},{text:"Forged when the moon forgot to rise",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the MYTHIC ","color":"gray"},{"text":"Nocturne, Blade of the Moonless Night","color":"dark_purple","bold":true},{"text":" from the Nitro Booster Crate! (1%)","color":"gray"}]'
@@ -113,12 +123,18 @@ Crate:
           Id: "heavenly_rose_helmet"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.9% chance"
+        - "<white>Common <reset><gray>- 11.7% chance"
+        - "<gray>Night Vision I"
+        - "<gray>Saturation II"
       DisplayEnchantments:
         - "protection:5"
+        - "unbreaking:4"
+        - "mending:1"
+        - "respiration:3"
+        - "aqua_affinity:1"
       Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_rose_helmet",equippable={slot:"head",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Helmet",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
+        - 'give %player% minecraft:netherite_helmet[item_model="framed:heavenly_rose_helmet",equippable={slot:"head",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Helmet",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,respiration:3,aqua_affinity:1,"excellentenchants:night_vision":1,"excellentenchants:saturation":2}] 1'
     "2":
       DisplayName: "<bold><light_purple>Rosewing Chestplate"
       DisplayItem: "netherite_chestplate"
@@ -128,12 +144,18 @@ Crate:
           Id: "heavenly_rose_chestplate"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.9% chance"
+        - "<white>Common <reset><gray>- 11.7% chance"
+        - "<gray>Dragon Heart II"
+        - "<gray>Regrowth II"
+        - "<gray>Fire Shield I"
       DisplayEnchantments:
         - "protection:5"
+        - "unbreaking:4"
+        - "mending:1"
+        - "thorns:3"
       Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_rose_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Chestplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
+        - 'give %player% minecraft:netherite_chestplate[item_model="framed:heavenly_rose_chestplate",equippable={slot:"chest",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Chestplate",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,thorns:3,"excellentenchants:dragon_heart":2,"excellentenchants:regrowth":2,"excellentenchants:fire_shield":1}] 1'
     "3":
       DisplayName: "<bold><light_purple>Rosewing Leggings"
       DisplayItem: "netherite_leggings"
@@ -143,12 +165,17 @@ Crate:
           Id: "heavenly_rose_leggings"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.9% chance"
+        - "<white>Common <reset><gray>- 11.7% chance"
+        - "<gray>Hardened II"
+        - "<gray>Darkness Cloak I"
       DisplayEnchantments:
         - "protection:5"
+        - "unbreaking:4"
+        - "mending:1"
+        - "swift_sneak:3"
       Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_rose_leggings",equippable={slot:"legs",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
+        - 'give %player% minecraft:netherite_leggings[item_model="framed:heavenly_rose_leggings",equippable={slot:"legs",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Leggings",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,swift_sneak:3,"excellentenchants:hardened":2,"excellentenchants:darkness_cloak":1}] 1'
     "4":
       DisplayName: "<bold><light_purple>Rosewing Boots"
       DisplayItem: "netherite_boots"
@@ -158,12 +185,18 @@ Crate:
           Id: "heavenly_rose_boots"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.9% chance"
+        - "<white>Common <reset><gray>- 11.7% chance"
+        - "<gray>Speed II"
+        - "<gray>Rebound I"
       DisplayEnchantments:
         - "protection:5"
+        - "unbreaking:4"
+        - "mending:1"
+        - "feather_falling:4"
+        - "depth_strider:3"
       Weight: 7
       Commands:
-        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_rose_boots",equippable={slot:"feet",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
+        - 'give %player% minecraft:netherite_boots[item_model="framed:heavenly_rose_boots",equippable={slot:"feet",asset_id:"framed:heavenly_rose"},custom_name={text:"Rosewing Boots",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={protection:5,unbreaking:4,mending:1,feather_falling:4,depth_strider:3,"excellentenchants:speed":2,"excellentenchants:rebound":1}] 1'
     "5":
       DisplayName: "<bold><light_purple>Amethyst Greatblade"
       DisplayItem: "diamond_sword"
@@ -173,13 +206,15 @@ Crate:
           Id: "fw_amethyst_greatblade"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.8% chance"
+        - "<white>Common <reset><gray>- 13.4% chance"
         - "<dark_gray><italic>Cut from a geode that never stopped growing"
       DisplayEnchantments:
         - "sharpness:5"
+        - "unbreaking:3"
+        - "looting:2"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_amethyst_greatblade",custom_name={text:"Amethyst Greatblade",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Cut from a geode that never stopped growing",color:"dark_gray",italic:true}],enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_amethyst_greatblade",custom_name={text:"Amethyst Greatblade",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Cut from a geode that never stopped growing",color:"dark_gray",italic:true}],enchantments={sharpness:5,unbreaking:3,looting:2}] 1'
     "6":
       DisplayName: "<bold><light_purple>Amethyst Greatpick"
       DisplayItem: "diamond_pickaxe"
@@ -189,13 +224,15 @@ Crate:
           Id: "fw_amethyst_greatpick"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.8% chance"
+        - "<white>Common <reset><gray>- 13.4% chance"
         - "<dark_gray><italic>Crystal that sings through ore"
       DisplayEnchantments:
         - "efficiency:5"
+        - "fortune:3"
+        - "unbreaking:3"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_amethyst_greatpick",custom_name={text:"Amethyst Greatpick",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Crystal that sings through ore",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_amethyst_greatpick",custom_name={text:"Amethyst Greatpick",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Crystal that sings through ore",color:"dark_gray",italic:true}],enchantments={efficiency:5,fortune:3,unbreaking:3}] 1'
     "7":
       DisplayName: "<bold><light_purple>Amethyst Greatshovel"
       DisplayItem: "diamond_shovel"
@@ -205,130 +242,38 @@ Crate:
           Id: "fw_amethyst_greatshovel"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
+        - "<white>Common <reset><gray>- 10.1% chance"
       DisplayEnchantments:
         - "efficiency:5"
+        - "unbreaking:3"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_amethyst_greatshovel",custom_name={text:"Amethyst Greatshovel",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3}] 1'
+        - 'give %player% minecraft:diamond_shovel[item_model="framed:fw_amethyst_greatshovel",custom_name={text:"Amethyst Greatshovel",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false}],enchantments={efficiency:5,unbreaking:3}] 1'
     "8":
       DisplayName: "<bold><light_purple>Amethyst Rod"
       DisplayItem: "fishing_rod"
       DisplayAmount: 1
       DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
+        - "<white>Common <reset><gray>- 10.1% chance"
         - "<dark_gray><italic>Placeholder model until a rod pack is added"
       DisplayEnchantments:
         - "luck_of_the_sea:4"
+        - "lure:3"
+        - "unbreaking:3"
+        - "mending:1"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:fishing_rod[custom_name={text:"Amethyst Rod",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:4,lure:3,unbreaking:3,mending:1}] 1'
+        - 'give %player% minecraft:fishing_rod[custom_name={text:"Amethyst Rod",color:"light_purple",bold:true,italic:false},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Placeholder model until a rod pack is added",color:"dark_gray",italic:true}],enchantments={luck_of_the_sea:4,lure:3,unbreaking:3,mending:1}] 1'
     "9":
       DisplayName: "<bold><light_purple>Rosewing Elytra"
       DisplayItem: "elytra"
       DisplayAmount: 1
       DisplayLore:
-        - "<aqua>Rare <reset><gray>- 2.5% chance"
+        - "<green>Uncommon <reset><gray>- 5% chance"
         - "<dark_gray><italic>Wings for those who boost the realm"
       DisplayEnchantments:
         - "unbreaking:3"
+        - "mending:1"
       Weight: 3
       Commands:
-        - 'give %player% minecraft:elytra[custom_name={text:"Rosewing Elytra",color:"light_purple",bold:true,italic:false},lore=[{text:"Rare",color:"aqua",bold:true,italic:false},{text:"Wings for those who boost the realm",color:"dark_gray",italic:true}],enchantments={unbreaking:3,mending:1}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the ","color":"gray"},{"text":"Rosewing Elytra","color":"light_purple","bold":true},{"text":" from the Nitro Booster Crate! (2.5%)","color":"gray"}]'
-    "10":
-      DisplayName: "<white>Enchanted Book"
-      DisplayItem: "enchanted_book"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.2% chance"
-      DisplayEnchantments:
-        - "mending:1"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:enchanted_book[stored_enchantments={mending:1}] 1'
-    "11":
-      DisplayName: "<white>Enchanted Book"
-      DisplayItem: "enchanted_book"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.4% chance"
-      DisplayEnchantments:
-        - "fortune:3"
-      Weight: 4
-      Commands:
-        - 'give %player% minecraft:enchanted_book[stored_enchantments={fortune:3}] 1'
-    "12":
-      DisplayName: "<white>Enchanted Book"
-      DisplayItem: "enchanted_book"
-      DisplayAmount: 1
-      DisplayLore:
-        - "<aqua>Rare <reset><gray>- 3.4% chance"
-      DisplayEnchantments:
-        - "protection:4"
-      Weight: 4
-      Commands:
-        - 'give %player% minecraft:enchanted_book[stored_enchantments={protection:4}] 1'
-    "13":
-      DisplayName: "<white>8x Diamond"
-      DisplayItem: "diamond"
-      DisplayAmount: 8
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.8% chance"
-      Weight: 8
-      Commands:
-        - 'give %player% minecraft:diamond 8'
-    "14":
-      DisplayName: "<white>4x Netherite Scrap"
-      DisplayItem: "netherite_scrap"
-      DisplayAmount: 4
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 4.2% chance"
-      Weight: 5
-      Commands:
-        - 'give %player% minecraft:netherite_scrap 4'
-    "15":
-      DisplayName: "<white>16x Emerald"
-      DisplayItem: "emerald"
-      DisplayAmount: 16
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:emerald 16'
-    "16":
-      DisplayName: "<white>32x Experience Bottle"
-      DisplayItem: "experience_bottle"
-      DisplayAmount: 32
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 6.8% chance"
-      Weight: 8
-      Commands:
-        - 'give %player% minecraft:experience_bottle 32'
-    "17":
-      DisplayName: "<white>32x Firework Rocket"
-      DisplayItem: "firework_rocket"
-      DisplayAmount: 32
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:firework_rocket 32'
-    "18":
-      DisplayName: "<white>16x Ender Pearl"
-      DisplayItem: "ender_pearl"
-      DisplayAmount: 16
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:ender_pearl 16'
-    "19":
-      DisplayName: "<white>32x Cooked Beef"
-      DisplayItem: "cooked_beef"
-      DisplayAmount: 32
-      DisplayLore:
-        - "<green>Uncommon <reset><gray>- 5.1% chance"
-      Weight: 6
-      Commands:
-        - 'give %player% minecraft:cooked_beef 32'
+        - 'give %player% minecraft:elytra[custom_name={text:"Rosewing Elytra",color:"light_purple",bold:true,italic:false},lore=[{text:"Uncommon",color:"green",bold:true,italic:false},{text:"Wings for those who boost the realm",color:"dark_gray",italic:true}],enchantments={unbreaking:3,mending:1}] 1'
