@@ -91,6 +91,7 @@ Crate:
         - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 1% chance"
         - "<dark_gray><italic>Pulled from something that was still hungry"
         - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Aura: <white>Tidal Spray <gray>particles"
         - "<gray>Impaling VII · Loyalty III · maxed · unbreakable"
         - "<gray>Thunder III"
       DisplayEnchantments:
@@ -200,13 +201,16 @@ Crate:
         - "<white>Common <reset><gray>- 17% chance"
         - "<dark_gray><italic>Tide-forged and sea-cold"
         - "<gray>Ability: <white>Thunder Call"
+        - "<red>+1 Attack Damage"
+        - "<gray>Aura: <white>Tidal Spray <gray>particles"
+        - "<gray>Vampire I"
         - "<gray>Thunder III"
       DisplayEnchantments:
         - "sharpness:4"
         - "unbreaking:3"
       Weight: 6
       Commands:
-        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:4,unbreaking:3,"excellentenchants:thunder":3}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_azure_greatsword",custom_name={text:"Azure Greatsword",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Tide-forged and sea-cold",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false},{text:"+1 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:6,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:1,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:4,unbreaking:3,"excellentenchants:vampire":1,"excellentenchants:thunder":3}] 1'
     "6":
       DisplayName: "<bold><aqua>Azure Greataxe"
       DisplayItem: "diamond_axe"
@@ -218,6 +222,10 @@ Crate:
       DisplayLore:
         - "<white>Common <reset><gray>- 14.1% chance"
         - "<gray>Ability: <white>Thunder Call"
+        - "<red>+1 Attack Damage"
+        - "<gray>Aura: <white>Tidal Spray <gray>particles"
+        - "<gray>Vampire I"
+        - "<gray>Decapitator II"
         - "<gray>Thunder III"
       DisplayEnchantments:
         - "sharpness:4"
@@ -225,4 +233,4 @@ Crate:
         - "unbreaking:3"
       Weight: 5
       Commands:
-        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:4,efficiency:4,unbreaking:3,"excellentenchants:thunder":3}] 1'
+        - 'give %player% minecraft:diamond_axe[item_model="framed:fw_azure_greataxe",custom_name={text:"Azure Greataxe",color:"aqua",bold:true,italic:false},custom_data={fwa:"storm",fwp:"water"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Ability: Thunder Call",color:"gray",italic:false},{text:"+1 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:8,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-3.0,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:1,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:4,efficiency:4,unbreaking:3,"excellentenchants:vampire":1,"excellentenchants:decapitator":2,"excellentenchants:thunder":3}] 1'

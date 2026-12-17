@@ -96,7 +96,13 @@ Crate:
         - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 1% chance"
         - "<dark_gray><italic>Forged when the moon forgot to rise"
         - "<gray>Ability: <white>Void Rot"
+        - "<red>+6 Attack Damage"
+        - "<gray>Aura: <white>Frostmist <gray>particles"
         - "<gray>Maxed enchants · unbreakable"
+        - "<gray>Vampire III"
+        - "<gray>Temper III"
+        - "<gray>Paralyze II"
+        - "<gray>Thunder III"
         - "<gray>Wither III"
         - "<gray>Blindness II"
       DisplayEnchantments:
@@ -111,7 +117,7 @@ Crate:
         - "knockback:2"
       Weight: 0.47475
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nocturne",custom_name={text:"Nocturne, Blade of the Moonless Night",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"frost",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Forged when the moon forgot to rise",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:fw_nocturne",custom_name={text:"Nocturne, Blade of the Moonless Night",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"frost",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Forged when the moon forgot to rise",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false},{text:"+6 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:7,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:6,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:vampire":3,"excellentenchants:temper":3,"excellentenchants:paralyze":2,"excellentenchants:thunder":3,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Nocturne, Blade of the Moonless Night","color":"dark_purple","bold":true},{"text":" from the Nitro Booster Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
@@ -209,6 +215,8 @@ Crate:
         - "<white>Common <reset><gray>- 16.9% chance"
         - "<dark_gray><italic>Cut from a geode that never stopped growing"
         - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Aura: <white>Frostmist <gray>particles"
+        - "<gray>Vampire I"
         - "<gray>Thunder III"
       DisplayEnchantments:
         - "sharpness:5"
@@ -216,7 +224,7 @@ Crate:
         - "looting:2"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_amethyst_greatblade",custom_name={text:"Amethyst Greatblade",color:"light_purple",bold:true,italic:false},custom_data={fwa:"storm",fwp:"frost"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Cut from a geode that never stopped growing",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:5,unbreaking:3,looting:2,"excellentenchants:thunder":3}] 1'
+        - 'give %player% minecraft:diamond_sword[item_model="framed:fw_amethyst_greatblade",custom_name={text:"Amethyst Greatblade",color:"light_purple",bold:true,italic:false},custom_data={fwa:"storm",fwp:"frost"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Cut from a geode that never stopped growing",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={sharpness:5,unbreaking:3,looting:2,"excellentenchants:vampire":1,"excellentenchants:thunder":3}] 1'
     "6":
       DisplayName: "<bold><light_purple>Amethyst Greatpick"
       DisplayItem: "diamond_pickaxe"
@@ -229,6 +237,9 @@ Crate:
         - "<white>Common <reset><gray>- 16.9% chance"
         - "<dark_gray><italic>Crystal that sings through ore"
         - "<gray>Ability: <white>Thunder Call"
+        - "<gray>Aura: <white>Frostmist <gray>particles"
+        - "<gray>Telekinesis I"
+        - "<gray>Haste I"
         - "<gray>Thunder III"
       DisplayEnchantments:
         - "efficiency:5"
@@ -236,7 +247,7 @@ Crate:
         - "unbreaking:3"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_amethyst_greatpick",custom_name={text:"Amethyst Greatpick",color:"light_purple",bold:true,italic:false},custom_data={fwa:"storm",fwp:"frost"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Crystal that sings through ore",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,"excellentenchants:thunder":3}] 1'
+        - 'give %player% minecraft:diamond_pickaxe[item_model="framed:fw_amethyst_greatpick",custom_name={text:"Amethyst Greatpick",color:"light_purple",bold:true,italic:false},custom_data={fwa:"storm",fwp:"frost"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Crystal that sings through ore",color:"dark_gray",italic:true},{text:"Ability: Thunder Call",color:"gray",italic:false}],enchantments={efficiency:5,fortune:3,unbreaking:3,"excellentenchants:telekinesis":1,"excellentenchants:haste":1,"excellentenchants:thunder":3}] 1'
     "7":
       DisplayName: "<bold><light_purple>Rosewing Elytra"
       DisplayItem: "elytra"

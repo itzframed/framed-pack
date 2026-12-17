@@ -96,7 +96,13 @@ Crate:
         - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 1% chance"
         - "<dark_gray><italic>Every soul it takes, it remembers"
         - "<gray>Ability: <white>Void Rot"
+        - "<red>+6 Attack Damage"
+        - "<gray>Aura: <white>Void Wisps <gray>particles"
         - "<gray>Maxed enchants · unbreakable"
+        - "<gray>Vampire III"
+        - "<gray>Temper III"
+        - "<gray>Paralyze II"
+        - "<gray>Thunder III"
         - "<gray>Wither III"
         - "<gray>Blindness II"
       DisplayEnchantments:
@@ -111,7 +117,7 @@ Crate:
         - "knockback:2"
       Weight: 0.34343
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_soulrender",custom_name={text:"Soulrender, Reaper of the Hollow Void",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Every soul it takes, it remembers",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false},{text:"+6 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:7,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:6,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:vampire":3,"excellentenchants:temper":3,"excellentenchants:paralyze":2,"excellentenchants:thunder":3,"excellentenchants:wither":3,"excellentenchants:blindness":2},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Soulrender, Reaper of the Hollow Void","color":"dark_purple","bold":true},{"text":" from the Void Reaver Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
@@ -209,6 +215,7 @@ Crate:
         - "<white>Common <reset><gray>- 8.7% chance"
         - "<dark_gray><italic>The bell tolls once per victim"
         - "<gray>Ability: <white>Void Rot"
+        - "<gray>Aura: <white>Void Wisps <gray>particles"
         - "<gray>Wither III"
         - "<gray>Blindness II"
       DisplayEnchantments:
@@ -232,12 +239,16 @@ Crate:
         - "<white>Common <reset><gray>- 8.7% chance"
         - "<dark_gray><italic>It hums with something that should not wake"
         - "<gray>Ability: <white>Void Rot"
+        - "<red>+2 Attack Damage"
+        - "<gray>Aura: <white>Void Wisps <gray>particles"
+        - "<gray>Vampire II"
+        - "<gray>Temper II"
         - "<gray>Wither III"
         - "<gray>Blindness II"
       DisplayEnchantments:
-        - "sharpness:6"
+        - "sharpness:7"
         - "unbreaking:3"
         - "mending:1"
       Weight: 3
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:dreaded_blade",custom_name={text:"Dreaded Blade",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"It hums with something that should not wake",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:dreaded_blade",custom_name={text:"Dreaded Blade",color:"dark_purple",bold:true,italic:false},custom_data={fwa:"void",fwp:"void"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"It hums with something that should not wake",color:"dark_gray",italic:true},{text:"Ability: Void Rot",color:"gray",italic:false},{text:"+2 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:7,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:2,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:7,unbreaking:3,mending:1,"excellentenchants:vampire":2,"excellentenchants:temper":2,"excellentenchants:wither":3,"excellentenchants:blindness":2}] 1'

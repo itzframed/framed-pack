@@ -95,7 +95,13 @@ Crate:
         - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 1% chance"
         - "<dark_gray><italic>Drawn only by the worthy"
         - "<gray>Ability: <white>Radiant Smite"
+        - "<red>+6 Attack Damage"
+        - "<gray>Aura: <white>Crusader Light <gray>particles"
         - "<gray>Maxed enchants · unbreakable"
+        - "<gray>Vampire III"
+        - "<gray>Temper III"
+        - "<gray>Paralyze II"
+        - "<gray>Thunder III"
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
@@ -110,7 +116,7 @@ Crate:
         - "knockback:2"
       Weight: 0.46465
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_true_excalibur",custom_name={text:"Excalibur, Oath of the First King",color:"gold",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Drawn only by the worthy",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_true_excalibur",custom_name={text:"Excalibur, Oath of the First King",color:"gold",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Drawn only by the worthy",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false},{text:"+6 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:7,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:6,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:vampire":3,"excellentenchants:temper":3,"excellentenchants:paralyze":2,"excellentenchants:thunder":3,"excellentenchants:double_strike":2,"excellentenchants:cure":1},unbreakable={}] 1'
         - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Excalibur, Oath of the First King","color":"gold","bold":true},{"text":" from the Crusader Crate! (1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
@@ -208,6 +214,8 @@ Crate:
         - "<white>Common <reset><gray>- 21.5% chance"
         - "<dark_gray><italic>Sworn to the last crusade"
         - "<gray>Ability: <white>Radiant Smite"
+        - "<gray>Aura: <white>Crusader Light <gray>particles"
+        - "<gray>Vampire I"
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
@@ -222,7 +230,7 @@ Crate:
         - "knockback:2"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:vampire":1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
     "6":
       DisplayName: "<bold><white>Crusader's Battleaxe"
       DisplayItem: "netherite_axe"
@@ -235,6 +243,9 @@ Crate:
         - "<white>Common <reset><gray>- 17.2% chance"
         - "<dark_gray><italic>For the heretics and the hardwood"
         - "<gray>Ability: <white>Radiant Smite"
+        - "<gray>Aura: <white>Crusader Light <gray>particles"
+        - "<gray>Vampire I"
+        - "<gray>Decapitator II"
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
@@ -244,4 +255,4 @@ Crate:
         - "mending:1"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,efficiency:5,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,efficiency:5,unbreaking:3,mending:1,"excellentenchants:vampire":1,"excellentenchants:decapitator":2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'

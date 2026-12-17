@@ -83,24 +83,39 @@ Crate:
       - "<bold><green>Vote Crate</bold>"
   Prizes:
     "80":
-      DisplayName: "<bold><gold>Netherite Sword"
+      DisplayName: "<bold><green>Thornbloom, the Verdant Sabre"
       DisplayItem: "netherite_sword"
+      Settings:
+        Model:
+          Namespace: "framed"
+          Id: "bm_floral_sabre"
       DisplayAmount: 1
       DisplayLore:
         - "<gold><bold>✦ LEGENDARY ✦</bold> <reset><gray>- 0.1% chance"
+        - "<dark_gray><italic>Grown from the first rose of spring"
+        - "<gray>Ability: <white>Venom Bloom"
+        - "<red>+6 Attack Damage"
+        - "<gray>Aura: <white>Verdant Petals <gray>particles"
         - "<gray>Sharpness X · maxed enchants · unbreakable"
+        - "<gray>Vampire III"
+        - "<gray>Temper III"
+        - "<gray>Paralyze II"
+        - "<gray>Thunder III"
+        - "<gray>Venom III"
       DisplayEnchantments:
         - "sharpness:10"
-        - "fire_aspect:2"
-        - "looting:3"
-        - "sweeping_edge:3"
-        - "knockback:2"
+        - "smite:5"
+        - "bane_of_arthropods:5"
         - "unbreaking:3"
         - "mending:1"
+        - "looting:3"
+        - "fire_aspect:2"
+        - "sweeping_edge:3"
+        - "knockback:2"
       Weight: 0.13413
       Commands:
-        - 'give %player% minecraft:netherite_sword[custom_name={text:"Netherite Sword",color:"gold",bold:true,italic:false},custom_data={fwp:"holy",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false}],enchantments={sharpness:10,fire_aspect:2,looting:3,sweeping_edge:3,knockback:2,unbreaking:3,mending:1},unbreakable={}] 1'
-        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Netherite Sword","color":"gold","bold":true},{"text":" from the Vote Crate! (0.1%)","color":"gray"}]'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_floral_sabre",custom_name={text:"Thornbloom, the Verdant Sabre",color:"green",bold:true,italic:false},custom_data={fwa:"nature",fwp:"nature",fwl:1b},lore=[{text:"✦ LEGENDARY ✦",color:"gold",bold:true,italic:false},{text:"Grown from the first rose of spring",color:"dark_gray",italic:true},{text:"Ability: Venom Bloom",color:"gray",italic:false},{text:"+6 Attack Damage",color:"red",italic:false}],attribute_modifiers=[{type:"minecraft:attack_damage",id:"minecraft:base_attack_damage",amount:7,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_speed",id:"minecraft:base_attack_speed",amount:-2.4,operation:"add_value",slot:"mainhand"},{type:"minecraft:attack_damage",id:"framed:tier_bonus",amount:6,operation:"add_value",slot:"mainhand"}],enchantments={sharpness:10,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:vampire":3,"excellentenchants:temper":3,"excellentenchants:paralyze":2,"excellentenchants:thunder":3,"excellentenchants:venom":3},unbreakable={}] 1'
+        - 'tellraw @a [{"text":"✦✦ ","color":"gold","bold":true},{"text":"%player%","color":"yellow"},{"text":" pulled the LEGENDARY ","color":"gray"},{"text":"Thornbloom, the Verdant Sabre","color":"green","bold":true},{"text":" from the Vote Crate! (0.1%)","color":"gray"}]'
         - 'execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1'
     "1":
       DisplayName: "<white>Iron Helmet"
