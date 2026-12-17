@@ -211,7 +211,7 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:6"
+        - "sharpness:7"
         - "smite:5"
         - "bane_of_arthropods:5"
         - "unbreaking:3"
@@ -222,7 +222,7 @@ Crate:
         - "knockback:2"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_divine_justice",custom_name={text:"Divine Justice",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Judgement given steel",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:bm_divine_justice",custom_name={text:"Divine Justice",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Judgement given steel",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
     "6":
       DisplayName: "<bold><aqua>Heavenly Partisan"
       DisplayItem: "netherite_spear"
@@ -238,9 +238,9 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:6"
+        - "sharpness:7"
         - "unbreaking:3"
         - "mending:1"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_spear[item_model="framed:fw_heavenly_partisan",custom_name={text:"Heavenly Partisan",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Thrown by a hand you never see",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_spear[item_model="framed:fw_heavenly_partisan",custom_name={text:"Heavenly Partisan",color:"aqua",bold:true,italic:false},custom_data={fwa:"holy",fwp:"holy"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Thrown by a hand you never see",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'

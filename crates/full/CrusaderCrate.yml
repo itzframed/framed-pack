@@ -211,7 +211,7 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:6"
+        - "sharpness:7"
         - "smite:5"
         - "bane_of_arthropods:5"
         - "unbreaking:3"
@@ -222,7 +222,7 @@ Crate:
         - "knockback:2"
       Weight: 10
       Commands:
-        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_sword[item_model="framed:crusader_greatsword",custom_name={text:"Crusader''s Oathblade",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"Sworn to the last crusade",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,smite:5,bane_of_arthropods:5,unbreaking:3,mending:1,looting:3,fire_aspect:2,sweeping_edge:3,knockback:2,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
     "6":
       DisplayName: "<bold><white>Crusader's Battleaxe"
       DisplayItem: "netherite_axe"
@@ -238,10 +238,10 @@ Crate:
         - "<gray>Double Strike II"
         - "<gray>Cure I"
       DisplayEnchantments:
-        - "sharpness:6"
+        - "sharpness:7"
         - "efficiency:5"
         - "unbreaking:3"
         - "mending:1"
       Weight: 8
       Commands:
-        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:6,efficiency:5,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
+        - 'give %player% minecraft:netherite_axe[item_model="framed:fw_iron_battle_axe",custom_name={text:"Crusader''s Battleaxe",color:"white",bold:true,italic:false},custom_data={fwa:"holy",fwp:"crusader"},lore=[{text:"Common",color:"white",bold:true,italic:false},{text:"For the heretics and the hardwood",color:"dark_gray",italic:true},{text:"Ability: Radiant Smite",color:"gray",italic:false}],enchantments={sharpness:7,efficiency:5,unbreaking:3,mending:1,"excellentenchants:double_strike":2,"excellentenchants:cure":1}] 1'
